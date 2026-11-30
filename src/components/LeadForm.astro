@@ -9,7 +9,7 @@ const quickHref = { kakao: site.kakaoChat, sms: site.sms, email: `mailto:${site.
 const [beforePrivacy, afterPrivacy] = F.agreeDetail.split('{privacy}');
 // 화면 스크립트용 문장
 const endpoint = site.formEndpoint || (site.formEmail ? `https://formsubmit.co/ajax/${site.formEmail}` : '');
-const msgs = { errAgree: F.errAgree, errReq: F.errReq, notReady: F.notReady, fail: F.fail, submit: F.submit, sending: F.sending, locale: F.dateLocale, thanks: `${p}/thanks`, lang };
+const msgs = { errAgree: F.errAgree, errReq: F.errReq, errEmail: F.errEmail, notReady: F.notReady, fail: F.fail, submit: F.submit, sending: F.sending, locale: F.dateLocale, thanks: `${p}/thanks`, lang };
 ---
 <section class="section lead" id="contact">
   <div class="wrap lead-in">
@@ -39,16 +39,21 @@ const msgs = { errAgree: F.errAgree, errReq: F.errReq, notReady: F.notReady, fai
         <label>{F.phone} <b>*</b>
           <input name="phone" required type="tel" autocomplete="tel" inputmode="tel" placeholder={F.phonePh} />
         </label>
+        <label>{F.email} {F.emailRequired ? <b>*</b> : <span class="opt">{F.optional}</span>}
+          <input name="email" type="email" autocomplete="email" inputmode="email" required={F.emailRequired} placeholder={F.emailPh} />
+        </label>
+      </div>
+      <div class="row2">
         <label>{F.region} <span class="opt">{F.optional}</span>
           <input name="region" autocomplete="address-level1" placeholder={F.regionPh} />
         </label>
+        <label>{F.type} <b>*</b>
+          <select name="type" required>
+            <option value="">{F.select}</option>
+            {F.types.map((x) => <option>{x}</option>)}
+          </select>
+        </label>
       </div>
-      <label>{F.type} <b>*</b>
-        <select name="type" required>
-          <option value="">{F.select}</option>
-          {F.types.map((x) => <option>{x}</option>)}
-        </select>
-      </label>
       <fieldset>
         <legend>{F.interest} <span class="opt">{F.multi}</span></legend>
         <div class="chips">
@@ -93,8 +98,16 @@ const msgs = { errAgree: F.errAgree, errReq: F.errReq, notReady: F.notReady, fai
         missing.focus();
         return;
       }
+      const emailEl = form.querySelector<HTMLInputElement>('[name=email]');
+      const emailVal = emailEl?.value.trim() || '';
+      if (emailEl && emailVal && !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(emailVal)) {
+        msg.textContent = L.errEmail;
+        msg.classList.add('err');
+        emailEl.focus();
+        return;
+      }
       const data = new URLSearchParams();
-      ['shop', 'name', 'phone', 'region', 'type', 'message'].forEach((k) => data.set(k, String(fd.get(k) || '').trim()));
+      ['shop', 'name', 'phone', 'email', 'region', 'type', 'message'].forEach((k) => data.set(k, String(fd.get(k) || '').trim()));
       data.set('interest', fd.getAll('interest').join(', '));
       data.set('agree_privacy', 'Y');
       data.set('agree_marketing', fd.get('agree_marketing') ? 'Y' : 'N');
@@ -106,7 +119,7 @@ const msgs = { errAgree: F.errAgree, errReq: F.errReq, notReady: F.notReady, fai
       // 메일로 받을 때는 항목 이름을 한국어로 바꿔서 보냄 (메일에 그대로 표로 찍힘)
       let body: URLSearchParams = data;
       if (endpoint?.includes('formsubmit.co')) {
-        const labels: Record<string, string> = { shop: '샵·클리닉', name: '성함', phone: '연락처', region: '지역', type: '업종', interest: '관심 항목', message: '문의 내용', agree_marketing: '마케팅 수신 동의', page: '신청 페이지', lang: '언어', submitted_at: '신청 시각' };
+        const labels: Record<string, string> = { shop: '샵·클리닉', name: '성함', phone: '연락처', email: '이메일', region: '지역', type: '업종', interest: '관심 항목', message: '문의 내용', agree_marketing: '마케팅 수신 동의', page: '신청 페이지', lang: '언어', submitted_at: '신청 시각' };
         body = new URLSearchParams();
         body.set('_subject', `[더셀젯 상담 신청] ${data.get('shop')} / ${data.get('name')}`);
         body.set('_template', 'table');
