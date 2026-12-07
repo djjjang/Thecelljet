@@ -196,9 +196,10 @@ const f = t.footer;
   .hd-in { display: flex; align-items: center; height: 74px; gap: 20px; transition: height .25s; }
   .hd.scrolled { box-shadow: 0 6px 20px rgba(15,23,42,.07); }
   .hd.scrolled .hd-in { height: 62px; }
-  .logo { display: flex; align-items: center; gap: 10px; text-decoration: none; color: var(--ink); }
+  .logo { display: flex; align-items: center; gap: 10px; text-decoration: none; color: var(--ink); flex: none; }
   .logo img { height: 46px; width: auto; }
-  .logo-text { font: 800 15px/1 var(--font-latin); letter-spacing: .08em; color: var(--brand); }
+  .logo-text { font: 800 15px/1 var(--font-latin); letter-spacing: .08em; color: var(--brand); white-space: nowrap; }
+  @media (max-width: 1500px) { .hd-in { gap: 12px; } .gnb a:not(.btn) { padding: 8px 6px; font-size: 14px; } .gnb-cta { margin-left: 6px; padding: 10px 14px; } .lang-sw a { padding: 5px 7px; } }
   .gnb { margin-left: auto; display: flex; align-items: center; gap: 2px; }
   .gnb a:not(.btn) { padding: 8px 10px; border-radius: 8px; color: var(--ink-2); font-weight: 700; font-size: 14.5px; text-decoration: none; white-space: nowrap; }
   .gnb .btn { white-space: nowrap; }
