@@ -300,6 +300,13 @@ export default {
     paid: 'This review was written in exchange for compensation such as a device.',
     note: 'Actual user reviews published with consent. Results may vary by individual.',
   },
+  video: {
+    eyebrow: 'How to Use', title: 'How-to video',
+    lead: 'From setup and attaching the ampoule cylinder to a demo of each care mode, step by step.',
+    schemaName: 'How to Use THE CELLJET | Needle-Free Cosmetic Delivery System Step-by-Step Guide',
+    play: 'Play the how-to video', chapters: 'Chapters (click to jump)', youtube: 'Watch on YouTube',
+    ch: ['Intro', 'Device overview & setup (power, PIN)', 'Touchscreen, modes & intensity', 'Blue LED & micro-vibration', 'Memory, settings & log', 'Pressure check & start', 'Attaching the ampoule cylinder', 'Demo - Scalp', 'Demo - Face & Neck', 'Demo - Body', 'Demo - Special', 'Closing'],
+  },
   guide: {
     eyebrow: 'Care Guide', title: 'Care guide by area',
     lead: 'Skin thickness differs by area, so each area has its own mode and intensity levels.',

@@ -7,6 +7,8 @@ import Lineup from './Lineup.astro';
 import BeforeAfter from './BeforeAfter.astro';
 import Reviews from './Reviews.astro';
 import CareGuide from './CareGuide.astro';
+import HowToVideo from './HowToVideo.astro';
+import { howToVideo } from '../data/content.js';
 import { site } from '../data/site.js';
 import { getT, prefix } from '../i18n/index.js';
 
@@ -35,6 +37,26 @@ const schema = [
     inLanguage: t.htmlLang,
     mainEntity: t.faqs.map((f) => ({ '@type': 'Question', name: f.q, acceptedAnswer: { '@type': 'Answer', text: f.a } })),
   },
+  (() => {
+    const v = howToVideo[lang] || howToVideo.ko;
+    return {
+      '@context': 'https://schema.org',
+      '@type': 'VideoObject',
+      name: t.video.schemaName,
+      description: t.video.lead,
+      inLanguage: t.htmlLang,
+      thumbnailUrl: [`https://i.ytimg.com/vi/${v.id}/maxresdefault.jpg`],
+      uploadDate: v.uploadDate,
+      duration: howToVideo.duration,
+      contentUrl: `https://www.youtube.com/watch?v=${v.id}`,
+      embedUrl: `https://www.youtube.com/embed/${v.id}`,
+      hasPart: howToVideo.chapters.map((s, i) => ({
+        '@type': 'Clip', name: t.video.ch[i], startOffset: s,
+        ...(howToVideo.chapters[i + 1] != null ? { endOffset: howToVideo.chapters[i + 1] } : { endOffset: 338 }),
+        url: `https://www.youtube.com/watch?v=${v.id}&t=${s}s`,
+      })),
+    };
+  })(),
 ];
 ---
 <Base description={t.meta.homeDesc} schema={schema} lang={lang} path="/">
@@ -149,6 +171,8 @@ const schema = [
   <BeforeAfter lang={lang} />
 
   <Simulator lang={lang} />
+
+  <HowToVideo lang={lang} />
 
   <CareGuide lang={lang} />
 

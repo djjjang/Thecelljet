@@ -287,6 +287,16 @@ export const reviews = [];
 // 2026-11-20 채움: 대표님이 준 제조사 제품 소개서(「더셀젯 비침습 인젝터」 p.3)의 모드별 단계·부위 기준
 // ⚠️ 소개서의 '통증·다이어트·림프절 순환' 표현은 미용기기 기준에 맞게 바꿈. 눈가·눈밑은 '눈꺼풀·안구 제외'를 붙임 (대표님 확인 필요)
 const SRC = '제조사 제품 소개서 (2026-11)';
+// 사용 방법 영상 (2026-12-07 업로드, 카이 채널). 언어별로 자막이 박힌 영상이 따로 있음
+export const howToVideo = {
+  ko: { id: 'rUCDRRxvrWw', uploadDate: '2026-12-02T10:00:06-08:00' },
+  en: { id: 'zUWtmcKkTpo', uploadDate: '2026-12-07T00:10:32-08:00' },
+  zh: { id: 'hbvh5cKQMgE', uploadDate: '2026-12-07T00:15:22-08:00' },
+  duration: 'PT5M38S',
+  // 챕터 시작 시각(초) — 세 언어 같은 편집본. 이름은 i18n의 video.ch
+  chapters: [0, 24, 50, 83, 110, 155, 180, 210, 235, 265, 281, 320],
+};
+
 export const careGuide = [
   {
     area: '얼굴 · 목', area_en: 'Face & Neck', area_zh: '面部 · 颈部', mode: 'FACE & NECK',

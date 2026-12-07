@@ -1,0 +1,79 @@
+---
+// 사용 방법 영상 (2026-12-07). 언어별로 자막이 박힌 영상이 따로 있음 → 그 언어 영상만 보여 줌
+// 처음엔 썸네일만 보여 주고, 누르면 그때 유튜브를 불러옴 (페이지 속도 유지)
+import { howToVideo } from '../data/content.js';
+import { getT } from '../i18n/index.js';
+const { lang = 'ko' } = Astro.props;
+const t = getT(lang);
+const V = t.video;
+const v = howToVideo[lang] || howToVideo.ko;
+const fmt = (s) => `${Math.floor(s / 60)}:${String(s % 60).padStart(2, '0')}`;
+---
+<section class="section soft" id="video">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <span class="eyebrow">{V.eyebrow}</span>
+      <h2 class="section-title">{V.title}</h2>
+      <p class="section-lead">{V.lead}</p>
+    </div>
+    <div class="hv reveal">
+      <div class="hv-player" data-id={v.id}>
+        <button type="button" class="hv-facade" aria-label={V.play}>
+          <img src={`https://i.ytimg.com/vi/${v.id}/maxresdefault.jpg`} alt={V.title} loading="lazy" width="1280" height="720" />
+          <span class="hv-play" aria-hidden="true"><svg viewBox="0 0 68 48" width="68" height="48"><path d="M66.5 7.7a8.5 8.5 0 0 0-6-6C55.3.3 34 .3 34 .3s-21.3 0-26.5 1.4a8.5 8.5 0 0 0-6 6C.1 12.9.1 24 .1 24s0 11.1 1.4 16.3a8.5 8.5 0 0 0 6 6c5.2 1.4 26.5 1.4 26.5 1.4s21.3 0 26.5-1.4a8.5 8.5 0 0 0 6-6c1.4-5.2 1.4-16.3 1.4-16.3s0-11.1-1.4-16.3z" fill="#0f4c5c"/><path d="M27 34V14l18 10z" fill="#fff"/></svg></span>
+        </button>
+      </div>
+      <div class="hv-side">
+        <p class="hv-sub">{V.chapters}</p>
+        <ol class="hv-ch">
+          {howToVideo.chapters.map((s, i) => (
+            <li><button type="button" class="hv-jump" data-t={s}><b>{fmt(s)}</b><span>{V.ch[i]}</span></button></li>
+          ))}
+        </ol>
+        <a class="hv-yt" href={`https://www.youtube.com/watch?v=${v.id}`} target="_blank" rel="noopener">{V.youtube} ↗</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<script>
+  function load(player: HTMLElement, start = 0) {
+    const id = player.dataset.id;
+    const f = document.createElement('iframe');
+    f.src = `https://www.youtube-nocookie.com/embed/${id}?autoplay=1&rel=0&start=${start}`;
+    f.title = 'YouTube video';
+    f.allow = 'accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture; fullscreen';
+    f.allowFullscreen = true;
+    player.replaceChildren(f);
+  }
+  document.querySelectorAll<HTMLElement>('.hv').forEach((box) => {
+    const player = box.querySelector<HTMLElement>('.hv-player')!;
+    box.querySelector('.hv-facade')?.addEventListener('click', () => load(player));
+    box.querySelectorAll<HTMLElement>('.hv-jump').forEach((b) =>
+      b.addEventListener('click', () => {
+        load(player, Number(b.dataset.t));
+        if (window.innerWidth < 900) player.scrollIntoView({ behavior: 'smooth', block: 'center' });
+      })
+    );
+  });
+</script>
+
+<style>
+  .hv { display: grid; grid-template-columns: minmax(0, 1.9fr) minmax(0, 1fr); gap: 24px; align-items: start; }
+  @media (max-width: 900px) { .hv { grid-template-columns: 1fr; } }
+  .hv-player { position: relative; aspect-ratio: 16 / 9; border-radius: 16px; overflow: hidden; background: #0b1f26; box-shadow: 0 18px 40px rgba(15, 76, 92, .16); }
+  .hv-player :global(iframe) { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; }
+  .hv-facade { all: unset; cursor: pointer; position: absolute; inset: 0; display: block; }
+  .hv-facade img { width: 100%; height: 100%; object-fit: cover; display: block; }
+  .hv-play { position: absolute; right: 4%; bottom: 6%; line-height: 0; transition: transform .2s; filter: drop-shadow(0 6px 14px rgba(0,0,0,.25)); }
+  @media (max-width: 600px) { .hv-play svg { width: 52px; height: 37px; } }
+  .hv-facade:hover .hv-play, .hv-facade:focus-visible .hv-play { transform: scale(1.08); }
+  .hv-facade:focus-visible { outline: 3px solid var(--brand); outline-offset: -3px; }
+  .hv-side { background: #fff; border: 1px solid var(--line); border-radius: 16px; padding: 18px; }
+  .hv-sub { font-weight: 800; font-size: 15px; margin: 0 0 8px; }
+  .hv-ch { list-style: none; margin: 0; padding: 0; display: grid; gap: 2px; }
+  .hv-jump { all: unset; box-sizing: border-box; cursor: pointer; width: 100%; display: grid; grid-template-columns: 46px 1fr; gap: 8px; padding: 7px 8px; border-radius: 8px; font-size: 14.5px; line-height: 1.4; color: var(--ink-2); }
+  .hv-jump:hover, .hv-jump:focus-visible { background: var(--bg-soft); color: var(--ink); }
+  .hv-jump b { color: var(--brand); font: 700 13.5px var(--font-latin); padding-top: 1px; }
+  .hv-yt { display: inline-block; margin-top: 12px; font-size: 14px; font-weight: 700; color: var(--brand); }
+</style>
