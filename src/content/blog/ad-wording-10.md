@@ -4,7 +4,7 @@ description: "니들프리 관리 홍보와 상담에서 자주 쓰지만 문제
 date: 2027-01-29
 category: "샵 운영"
 keyword: "에스테틱 광고 표현"
-approved: false
+approved: true
 ---
 
 <div class="callout"><p>이 글의 요점</p><ul><li>미용기기와 화장품은 <strong>질병 · 치료 · 의료</strong>처럼 들리는 말을 쓸 수 없습니다.</li><li>"즉시 · 100% · 통증 없음" 같은 <strong>절대 표현</strong>도 문제가 되기 쉽습니다.</li><li>올리기 전에 아래 10가지만 확인하면 대부분 걸러집니다.</li></ul></div>

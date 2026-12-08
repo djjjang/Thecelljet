@@ -4,7 +4,7 @@ description: "두피 관리를 받은 고객에게 집에서 할 수 있는 샴�
 date: 2027-01-06
 category: "고객 응대"
 keyword: "샴푸 두피 마사지"
-approved: false
+approved: true
 ---
 
 <div class="callout"><p>이 글의 요점</p><ul><li>두피 관리를 받은 고객에게 <strong>집에서 할 일 하나</strong>를 알려 주면 다음 방문으로 이어지기 쉽습니다.</li><li>샴푸할 때 <strong>헤어라인 → 정수리 → 뒤통수 → 귀 뒤 · 목</strong> 순서로 누르기만 하면 됩니다.</li><li>핵심은 <strong>손톱 말고 손끝, 문지르지 말고 꾹꾹</strong>입니다.</li></ul></div>

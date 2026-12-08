@@ -4,7 +4,7 @@ description: "니들프리 앰플 관리 후 손으로 마무리할 때 어느 �
 date: 2027-01-01
 category: "앰플 · 관리"
 keyword: "얼굴 관리 방향"
-approved: false
+approved: true
 ---
 
 <div class="callout"><p>이 글의 요점</p><ul><li>얼굴은 <strong>안쪽에서 바깥쪽으로</strong>, 마지막은 <strong>목을 따라 아래로</strong> 정리합니다.</li><li>순서는 이마 → 볼 → 턱선 → 목, 네 단계면 충분합니다.</li><li>문지르지 말고 <strong>손끝으로 지그시 누르며</strong> 천천히 옮기세요.</li></ul></div>

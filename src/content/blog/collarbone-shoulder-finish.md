@@ -4,7 +4,7 @@ description: "얼굴 관리의 마지막 5분, 쇄골과 어깨 라인을 정리
 date: 2027-01-18
 category: "앰플 · 관리"
 keyword: "쇄골 어깨 마무리"
-approved: false
+approved: true
 ---
 
 <div class="callout"><p>이 글의 요점</p><ul><li>얼굴 관리는 <strong>목 → 쇄골 → 어깨</strong>까지 내려와야 정돈된 느낌으로 끝납니다.</li><li>쇄골은 <strong>가운데에서 바깥쪽</strong>, 어깨는 <strong>목 옆에서 어깨 끝</strong> 방향입니다.</li><li>뼈 위를 세게 누르지 말고, <strong>손바닥 전체로 넓게</strong> 쓸어 주세요.</li></ul></div>

@@ -4,7 +4,7 @@ description: "쉽게 붉어지고 예민한 고객에게 니들프리 진정 케
 date: 2027-01-08
 category: "앰플 · 관리"
 keyword: "민감 피부 진정 관리"
-approved: false
+approved: true
 ---
 
 <div class="callout"><p>이 글의 요점</p><ul><li>예민한 고객의 진정 케어는 <strong>RS 앰플, 낮은 단계, 좁은 부위</strong>부터 시작합니다.</li><li>메뉴의 핵심은 효과보다 <strong>"편안했다"는 경험</strong>입니다.</li><li>관리 전 상담에서 <strong>오늘 쉬어야 하는 피부</strong>를 먼저 걸러 내세요.</li></ul></div>

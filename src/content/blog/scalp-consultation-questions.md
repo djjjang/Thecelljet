@@ -4,7 +4,7 @@ description: "두피 관리를 원하는 고객과 상담할 때 무엇을 물�
 date: 2027-01-11
 category: "고객 응대"
 keyword: "두피 관리 상담"
-approved: false
+approved: true
 ---
 
 <div class="callout"><p>이 글의 요점</p><ul><li>"두피가 고민이에요"라는 말 안에는 <strong>건조 · 유분 · 가려움 · 빠지는 머리</strong>가 섞여 있습니다. 나눠서 물어야 합니다.</li><li>질문 5가지면 고객 고민과 관리 방향이 정리됩니다.</li><li>빠지는 머리가 갑자기 늘었거나 염증이 있으면 <strong>병원 진료를 먼저</strong> 권하세요.</li></ul></div>

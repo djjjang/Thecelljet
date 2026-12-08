@@ -4,7 +4,7 @@ description: "두피 관리 고객이 아톤플러스 HS 앰플에 대해 자주
 date: 2027-01-22
 category: "고객 응대"
 keyword: "두피 앰플"
-approved: false
+approved: true
 ---
 
 <div class="callout"><p>이 글의 요점</p><ul><li>HS는 <strong>두피 · 모발 케어</strong> 앰플입니다. 쓸 때는 <strong>두피 모드</strong>로 바꾸고 시작합니다.</li><li>고객 질문의 절반은 "탈모에 좋아요?"입니다. 답은 <strong>정직하게</strong> 준비해 두세요.</li><li>모르는 숫자, 확인 안 된 효과는 <strong>말하지 않는 것</strong>이 원칙입니다.</li></ul></div>

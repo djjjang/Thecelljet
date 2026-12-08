@@ -4,7 +4,7 @@ description: "아톤플러스 LS 앰플은 얼굴과 바디에 모두 씁니다.
 date: 2027-01-15
 category: "앰플 · 관리"
 keyword: "탄력 케어 메뉴"
-approved: false
+approved: true
 ---
 
 <div class="callout"><p>이 글의 요점</p><ul><li>LS는 <strong>바디 · 얼굴</strong>에 쓰는 탄력 케어 앰플입니다. 메뉴는 부위별로 나눠 두세요.</li><li>얼굴은 <strong>얼굴 · 목 모드</strong>, 바디는 <strong>바디 모드(단발 샷)</strong>로 바꿔서 시작합니다.</li><li>"리프팅 · 슬리밍 · 사이즈 감소"는 쓸 수 없는 말입니다. <strong>"탄탄하게 가꾸는 케어"</strong>로 설명하세요.</li></ul></div>

@@ -4,7 +4,7 @@ description: "아톤플러스 앰플 6종에는 모두 PDRN(Sodium DNA)이 들�
 date: 2027-01-04
 category: "앰플 · 관리"
 keyword: "PDRN 앰플"
-approved: false
+approved: true
 ---
 
 <div class="callout"><p>이 글의 요점</p><ul><li>아톤플러스 앰플 6종에는 <strong>모두 PDRN(Sodium DNA)</strong>이 들어 있습니다.</li><li>고객은 PDRN을 <strong>병원 주사 이름</strong>으로 먼저 알고 있는 경우가 많습니다. 그래서 설명이 더 중요합니다.</li><li>앰플 속 PDRN은 <strong>화장품 원료</strong>입니다. 설명도 화장품의 범위 안에서 하세요.</li></ul></div>

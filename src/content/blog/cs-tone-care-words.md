@@ -4,7 +4,7 @@ description: "칙칙한 피부톤이 고민인 고객에게 아톤플러스 CS �
 date: 2027-01-20
 category: "고객 응대"
 keyword: "피부톤 관리 상담"
-approved: false
+approved: true
 ---
 
 <div class="callout"><p>이 글의 요점</p><ul><li>CS는 <strong>맑은 피부톤 케어</strong> 앰플입니다. 알부틴 · 글루타치온 · 나이아신아마이드가 들어 있습니다.</li><li>"미백 · 기미 제거 · 하얘져요"는 함부로 쓸 수 없는 말입니다.</li><li>고객에게는 <strong>"칙칙해 보이는 피부를 맑고 균일하게 가꿔요"</strong>라고 설명하세요.</li></ul></div>

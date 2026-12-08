@@ -4,7 +4,7 @@ description: "니들프리 장비는 9단계 강도를 쓰지만, 정답은 고�
 date: 2027-01-13
 category: "앰플 · 관리"
 keyword: "니들프리 강도 조절"
-approved: false
+approved: true
 ---
 
 <div class="callout"><p>이 글의 요점</p><ul><li>강도는 <strong>낮은 단계에서 시작해 한 단계씩</strong> 올립니다.</li><li>올리기 전에는 꼭 <strong>고객에게 묻고</strong>, 피부를 눈으로 확인하세요.</li><li>따갑다 · 화끈하다는 말이 나오면 <strong>바로 낮추거나 멈춥니다.</strong></li></ul></div>

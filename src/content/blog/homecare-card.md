@@ -4,7 +4,7 @@ description: "관리 후 고객 손에 쥐여 줄 셀프 케어 카드 한 장�
 date: 2027-01-25
 category: "샵 운영"
 keyword: "홈케어 안내 카드"
-approved: false
+approved: true
 ---
 
 <div class="callout"><p>이 글의 요점</p><ul><li>관리 후 <strong>카드 한 장</strong>을 주면 고객은 집에서도 샵을 떠올립니다.</li><li>카드에는 <strong>동작 2~3개와 다음 예약일</strong>만 넣으세요. 많으면 안 읽습니다.</li><li>효과 약속 대신 <strong>"이렇게 하세요"</strong>만 적습니다.</li></ul></div>

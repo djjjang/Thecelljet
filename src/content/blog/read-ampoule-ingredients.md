@@ -4,7 +4,7 @@ description: "PDRN, 나이아신아마이드, 아세틸헥사펩타이드-8… �
 date: 2027-01-27
 category: "앰플 · 관리"
 keyword: "앰플 성분"
-approved: false
+approved: true
 ---
 
 <div class="callout"><p>이 글의 요점</p><ul><li>성분표는 <strong>많이 들어간 순서</strong>대로 적혀 있습니다. 앞쪽 원료가 그 앰플의 바탕입니다.</li><li>원료 이름은 <strong>"무엇에서 온 성분인지 · 어떤 느낌을 주는지"</strong>로 바꿔 말하면 쉽습니다.</li><li>원료의 효능을 <strong>그 앰플의 효과처럼</strong> 말하면 안 됩니다.</li></ul></div>
