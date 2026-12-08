@@ -1,6 +1,7 @@
 ---
 // 부위별 관리 가이드. 대표님·제조사 교육 자료로 확인된 항목(confirmed: true)만 보인다 (없으면 칸 자체가 숨겨짐)
 import { careGuide } from '../data/content.js';
+import CareDirection from './CareDirection.astro';
 import { getT } from '../i18n/index.js';
 const { lang = 'ko' } = Astro.props;
 const t = getT(lang);
@@ -47,6 +48,7 @@ const list = careGuide.filter((g) => g.confirmed === true && g.area && g.mode &&
         </article>
       ))}
     </div>
+    <CareDirection lang={lang} />
     <p class="cg-note">{G.note}</p>
     <p class="cg-dl-wrap"><a class="btn btn-ghost" href="/manual/thecelljet-manual-ko-v3.pdf" target="_blank" rel="noopener" download>{G.manual} ↓</a></p>
   </div>

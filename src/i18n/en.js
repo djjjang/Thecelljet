@@ -307,6 +307,15 @@ export default {
     play: 'Play the how-to video', chapters: 'Chapters (click to jump)', youtube: 'Watch on YouTube',
     ch: ['Intro', 'Device overview & setup (power, PIN)', 'Touchscreen, modes & intensity', 'Blue LED & micro-vibration', 'Memory, settings & log', 'Pressure check & start', 'Attaching the ampoule cylinder', 'Demo - Scalp', 'Demo - Face & Neck', 'Demo - Body', 'Demo - Special', 'Closing'],
   },
+  direction: {
+    title: 'Care direction',
+    lead: 'After delivering the ampoule, finish by hand following these directions. Do not rub; press gently with your fingertips and move slowly.',
+    faceTitle: 'Face & neck', faceAlt: 'Care direction for the face and neck',
+    face: ['Forehead: from the center toward the temples', 'Cheeks: from beside the nose toward the front of the ears', 'Jawline: from the chin toward below the ears', 'Neck: from below the ears down toward the collarbone to finish'],
+    scalpTitle: 'Scalp', scalpAlt: 'Care direction for the scalp',
+    scalp: ['From the hairline toward the crown', 'From the crown toward the back of the head', 'From behind the ears down toward the neck to finish'],
+    note: '* A reference for hand direction and order. Adjust pressure to each client’s skin and scalp; detailed techniques are covered in the user training.',
+  },
   guide: {
     eyebrow: 'Care Guide', title: 'Care guide by area',
     lead: 'Skin thickness differs by area, so each area has its own mode and intensity levels.',
