@@ -1,0 +1,87 @@
+---
+// 분해 금지 필수 공지 (2026-12-10 대표님 요청, 카이 확인). 대표님이 준 AI 그림 대신 실제 제품 사진으로 다시 만듦
+const { lang = 'ko' } = Astro.props;
+const T = {
+  ko: {
+    tag: '필수 공지',
+    title: '더셀젯 사용자분들께 알려 드립니다',
+    head: '기계 본체 · 핸드피스 · 거치대의<br /><em>각 부분을 분해하면 안 됩니다.</em>',
+    parts: ['기계 본체', '핸드피스', '거치대'],
+    ban: '분해 금지',
+    note: '각 부분을 임의로 분해할 경우 <b>기계 고장의 원인</b>이 되고, <b>실제로 사례가 발생</b>하였습니다.',
+    as: '이상이 느껴지면 분해하지 마시고 구입처로 A/S를 요청해 주세요.',
+    alt: '더셀젯 본체와 핸드피스, 거치대 위치',
+  },
+  en: {
+    tag: 'Important Notice',
+    title: 'For all THE CELLJET users',
+    head: 'Do not disassemble<br /><em>the main unit, handpiece or holder.</em>',
+    parts: ['Main unit', 'Handpiece', 'Holder'],
+    ban: 'Do not disassemble',
+    note: 'Disassembling any part on your own <b>can cause the device to break down</b>, and <b>such cases have actually occurred</b>.',
+    as: 'If something seems wrong, please do not open the device. Contact your seller for after-sales service.',
+    alt: 'Location of the main unit, handpiece and holder of THE CELLJET',
+  },
+  zh: {
+    tag: '重要提示',
+    title: '致所有 THE CELLJET 用户',
+    head: '请勿拆卸<br /><em>主机、手柄及手柄支架。</em>',
+    parts: ['主机', '手柄', '手柄支架'],
+    ban: '禁止拆卸',
+    note: '擅自拆卸任何部件<b>会导致设备故障</b>，且<b>已有实际案例发生</b>。',
+    as: '如发现异常，请勿自行拆开，请联系购买处申请售后服务。',
+    alt: 'THE CELLJET 主机、手柄及手柄支架的位置',
+  },
+}[lang] ?? null;
+---
+{T && (
+<aside class="nd reveal" aria-label={T.tag}>
+  <div class="nd-top">
+    <span class="nd-ico" aria-hidden="true">!</span>
+    <div>
+      <span class="nd-tag">{T.tag}</span>
+      <p class="nd-title">{T.title}</p>
+    </div>
+  </div>
+  <div class="nd-body">
+    <figure class="nd-fig">
+      <img src="/images/celljet-device.webp" alt={T.alt} width="1200" height="950" loading="lazy" decoding="async" />
+      <span class="nd-pin" style="left:30%;top:66%"><i>1</i></span>
+      <span class="nd-pin" style="left:88%;top:22%"><i>2</i></span>
+      <span class="nd-pin" style="left:75%;top:36%"><i>3</i></span>
+    </figure>
+    <div class="nd-text">
+      <p class="nd-head" set:html={T.head} />
+      <ul class="nd-list">
+        {T.parts.map((p, i) => <li><i>{i + 1}</i><b>{p}</b><span>{T.ban}</span></li>)}
+      </ul>
+    </div>
+  </div>
+  <p class="nd-note" set:html={T.note} />
+  <p class="nd-as">{T.as}</p>
+</aside>
+)}
+
+<style>
+  .nd { margin: 40px auto 0; max-width: 860px; border-radius: var(--radius); overflow: hidden; border: 1.5px solid #f3c2c4; background: #fff; box-shadow: 0 10px 30px rgba(190, 18, 30, .06); }
+  .nd-top { display: flex; align-items: center; gap: 14px; padding: 16px 22px; background: linear-gradient(90deg, #c8102e, #e5484d); color: #fff; }
+  .nd-ico { flex: none; width: 38px; height: 38px; border-radius: 50%; background: #fff; color: #c8102e; display: grid; place-items: center; font: 900 22px/1 var(--font-latin, sans-serif); }
+  .nd-tag { display: inline-block; padding: 2px 9px; border-radius: 999px; background: #ffe14d; color: #7a1010; font-size: 12.5px; font-weight: 800; }
+  .nd-title { margin: 4px 0 0; font-size: 17px; font-weight: 800; }
+  .nd-body { display: grid; grid-template-columns: 1.1fr 1fr; gap: 24px; align-items: center; padding: 22px 24px 6px; }
+  @media (max-width: 760px) { .nd-body { grid-template-columns: 1fr; gap: 14px; } }
+  .nd-fig { position: relative; margin: 0; }
+  .nd-fig img { display: block; width: 100%; height: auto; }
+  .nd-pin { position: absolute; transform: translate(-50%, -50%); width: 30px; height: 30px; border-radius: 50%; background: rgba(200, 16, 46, .18); display: grid; place-items: center; }
+  .nd-pin i { width: 22px; height: 22px; border-radius: 50%; background: #c8102e; color: #fff; display: grid; place-items: center; font: 800 12.5px/1 var(--font-latin, sans-serif); font-style: normal; box-shadow: 0 0 0 2px #fff; }
+  .nd-head { margin: 0; font-size: 20px; font-weight: 800; line-height: 1.45; color: var(--navy); }
+  .nd-head :global(em) { font-style: normal; color: #c8102e; }
+  .nd-list { list-style: none; margin: 14px 0 0; padding: 0; display: grid; gap: 8px; }
+  .nd-list li { display: flex; align-items: center; gap: 10px; padding: 10px 12px; border-radius: 10px; background: #fff5f5; border: 1px solid #fadadb; font-size: 15px; }
+  .nd-list i { flex: none; width: 22px; height: 22px; border-radius: 50%; background: #c8102e; color: #fff; display: grid; place-items: center; font: 800 12.5px/1 var(--font-latin, sans-serif); font-style: normal; }
+  .nd-list b { color: var(--navy); }
+  .nd-list span { margin-left: auto; color: #c8102e; font-weight: 800; font-size: 13.5px; }
+  .nd-note { margin: 16px 24px 0; padding: 14px 16px; border-radius: 12px; background: #fff1f1; color: #4a1515; font-size: 15.5px; line-height: 1.6; }
+  .nd-note :global(b) { color: #c8102e; }
+  .nd-as { margin: 10px 24px 20px; font-size: 13.5px; color: var(--ink-3); }
+</style>
