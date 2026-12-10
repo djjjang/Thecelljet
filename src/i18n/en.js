@@ -18,7 +18,7 @@ export default {
     siteName: 'THE CELLJET',
     defaultTitle: 'THE CELLJET | Needle-Free Cosmetic Delivery System',
     titleSuffix: ' | THE CELLJET',
-    homeDesc: 'THE CELLJET is a professional, needle-free cosmetic device that delivers ampoules onto the skin with a solenoid-driven electromagnetic jet. 0.5 cc full-shot, up to 5 Hz, 4 modes × 9 levels. KC registered, CE (LVD · EMC), 3 Korean patents. Made in Korea.',
+    homeDesc: 'THE CELLJET is a professional, needle-free cosmetic device that delivers ampoules onto the skin with a solenoid-driven electromagnetic jet. 0.5 mL full-shot, up to 5 Hz, 4 modes × 9 levels. KC registered, CE (LVD · EMC), 3 Korean patents. Made in Korea.',
     orgName: 'THE CELLJET',
     productName: 'SUMI THE CELLJET Cosmetic Delivery System',
     productAlt: ['THE CELLJET', 'Needle-free cosmetic delivery system'],
@@ -58,16 +58,16 @@ export default {
   hero: {
     badges: ['KC registered · 3 patents', 'Researched, developed & made in Korea'],
     h1a: 'THE CELLJET', h1hl: 'Needle-free', h1b: 'ampoule delivery',
-    lead: 'A solenoid-driven electromagnetic jet spreads 0.5 cc of ampoule evenly onto the skin.<br class="pc" /> A <strong>professional cosmetic device</strong> for skin care salons and clinics.',
+    lead: 'A solenoid-driven electromagnetic jet spreads 0.5 mL of ampoule evenly onto the skin.<br class="pc" /> A <strong>professional cosmetic device</strong> for skin care salons and clinics.',
     checks: ['Dual pulse minimizes splatter and waste', 'Steady pressure to the last drop (full-shot)', '4 modes: Face & Neck · Scalp · Body · Special', 'Vibration and blue LED touch control on the handpiece'],
     cta: 'Request a Demo', call: 'Call',
-    f1: ['Up to 5 Hz', 'continuous shots'], f2: ['0.5 cc', 'full-shot cartridge'],
+    f1: ['Up to 5 Hz', 'continuous shots'], f2: ['0.5 mL', 'full-shot cylinder'],
     deviceAlt: 'THE CELLJET (SUMI THE CELLJET) main unit and handpiece',
   },
   stats: [
     { value: '20–25', unit: 'MPa', label: 'Jet pressure', sub: 'Electromagnetic jet' },
     { value: 'Up to 5', unit: 'Hz', label: 'Continuous shots', sub: 'Single shot in Body mode' },
-    { value: '0.5', unit: 'cc', label: 'Cartridge', sub: 'Steady to the last drop' },
+    { value: '0.5', unit: 'cc', label: 'Cylinder', sub: 'Steady to the last drop' },
     { value: '4 × 9', unit: '', label: 'Modes × levels', sub: '9 levels per mode' },
   ],
 
@@ -88,7 +88,7 @@ export default {
     head: ['', 'Air-pressure type', 'THE CELLJET electromagnetic type'],
     rows: [
       ['Pressure source', 'Compressed air', 'Solenoid-driven electromagnetic jet'],
-      ['Pressure consistency', 'Pressure may vary during use', 'Consistent pressure to the end of the 0.5 cc cartridge'],
+      ['Pressure consistency', 'Pressure may vary during use', 'Consistent pressure to the end of the 0.5 mL cylinder'],
       ['Ampoule loss', 'Splashing and run-off during spraying', 'Dual pulse reduces splashing and loss'],
       ['Fine control', '', '4 modes × 9 levels, up to 5 shots per second'],
     ],
@@ -96,8 +96,8 @@ export default {
 
   techTitle: '4 Core Technologies',
   techs: [
-    { ...ko.techs[0], title: 'Dual Pulse Precision System', desc: 'Each shot is split into two short micro-bursts. This reduces ampoule splatter and waste, and allows finer control of the amount delivered.', alt: 'THE CELLJET handpiece nozzle and cartridge' },
-    { ...ko.techs[1], title: 'Full-Shot Performance', desc: 'Pressure stays steady even as the 0.5 cc cartridge empties — the same force from the first shot to the last, with no ampoule left behind.', alt: 'Holding the THE CELLJET handpiece next to the main unit' },
+    { ...ko.techs[0], title: 'Dual Pulse Precision System', desc: 'Each shot is split into two short micro-bursts. This reduces ampoule splatter and waste, and allows finer control of the amount delivered.', alt: 'THE CELLJET handpiece nozzle and cylinder' },
+    { ...ko.techs[1], title: 'Full-Shot Performance', desc: 'Pressure stays steady even as the 0.5 mL cylinder empties — the same force from the first shot to the last, with no ampoule left behind.', alt: 'Holding the THE CELLJET handpiece next to the main unit' },
     { ...ko.techs[2], title: 'Handpiece Touch Sensors (Vibration · Blue LED)', desc: 'Touch sensors on the handpiece turn low-frequency vibration and the blue LED on or off. Vibration eases the moment of each shot, and the LED light shows that the handpiece is in proper contact with the skin.', alt: 'Vibration and LED touch sensors on the THE CELLJET handpiece' },
     { ...ko.techs[3], title: 'Smart Stabilization System', desc: 'Monitors the handpiece temperature and current in real time and stops immediately if anything abnormal is detected. A pressure-check screen, usage logs and PIN lock keep the device well managed.', alt: 'THE CELLJET 10.1-inch touchscreen' },
   ],
@@ -141,7 +141,7 @@ export default {
     keySpecs: [
       ['Jet pressure', '20–25 MPa', 'Electromagnetic jet'],
       ['Continuous shots', 'Up to 5 Hz', 'Single shot in Body mode'],
-      ['Cartridge', '0.5 cc', 'Steady to the last drop'],
+      ['Cylinder', '0.5 mL', 'Steady to the last drop'],
       ['Control panel', '10.1"', 'Color LCD touchscreen'],
     ],
     advTitle: 'What makes it different',
@@ -160,7 +160,7 @@ export default {
     ampMore: 'and more (see product label for the full list)',
     ampNote: 'All ATON PLUS ampoules contain PDRN (Sodium DNA). Please check the product label for full ingredients and directions.',
     accTitle: 'THE CELLJET consumables',
-    accNote: '※ The cylinder, adapter and cylinder cap are also compatible with standard products. Consumables such as cartridges, ampoules and cables are not covered by the warranty.',
+    accNote: '※ The cylinder, adapter and cylinder cap are also compatible with standard products. Consumables such as cylinders, ampoules and cables are not covered by the warranty.',
     ampPoint: 'Care point', ampUse: 'Main areas',
     ampHowTitle: 'How to use the ampoules',
     ampHow: [
@@ -211,7 +211,7 @@ export default {
     items: [
       ['Modes · levels by area', 'Learn when and how to use the Face & Neck, Scalp, Body and Special modes, and how to raise the level.'],
       ['Choosing ampoules', 'Learn to set the care goal through consultation and choose the right ATON PLUS ampoule.'],
-      ['Safety · hygiene', 'Learn areas to avoid, protective eyewear, overheat stop, cartridge replacement and hygiene.'],
+      ['Safety · hygiene', 'Learn areas to avoid, protective eyewear, overheat stop, cylinder replacement and hygiene.'],
     ],
     note: 'Training schedule and format will be explained during consultation.',
   },
@@ -239,8 +239,8 @@ export default {
     { q: 'Is it a medical device?', a: 'No. THE CELLJET is a cosmetic device and is not intended to diagnose or treat any disease. It is KC registered (electrical safety, EMC) and meets CE (LVD, EMC) requirements.' },
     { q: 'Who uses it, and where?', a: 'Trained professionals use it in skin care salons, aesthetic centers and clinic care rooms. As it delivers ampoules with pressure, user training is essential to use it correctly and efficiently, and training is provided with every installation.' },
     { q: 'Which areas can it be used on?', a: 'There are 4 modes — Face & Neck, Scalp, Body and Special (for high-performance ampoules) — each with 9 intensity levels. It is not used on the eyelids or close to the eyeball.' },
-    { q: 'Which ampoules does it use?', a: 'There are 6 dedicated ATON PLUS ampoules (CS, FS, HS, LS, MS, RS). It uses a 0.5 cc syringe, adapter and cap, which are also compatible with standard products.' },
-    { q: 'What about warranty and service?', a: 'Main parts such as electronics, the power unit and the solenoid are covered free of charge for 1 year from purchase. Consumables such as cartridges, ampoules and cables are excluded, and the warranty applies only to products from authorized channels. The handpiece lasts about 1,000,000 shots.' },
+    { q: 'Which ampoules does it use?', a: 'There are 6 dedicated ATON PLUS ampoules (CS, FS, HS, LS, MS, RS). It uses a 0.5 mL cylinder, adapter and cap, which are also compatible with standard products.' },
+    { q: 'What about warranty and service?', a: 'Main parts such as electronics, the power unit and the solenoid are covered free of charge for 1 year from purchase. Consumables such as cylinders, ampoules and cables are excluded, and the warranty applies only to products from authorized channels. The handpiece lasts about 1,000,000 shots.' },
     { q: 'Can I see the device and get a consultation?', a: `Yes. Contact us by email (cuenter333@gmail.com), phone (${phone}), KakaoTalk channel "THE CELLJET", or the form below. We will arrange a demo and consultation.` },
   ],
 
