@@ -87,7 +87,8 @@ export const ampoules = [
   { code: 'LS', name: 'Lifting & Firming Solution', vol: '5ml × 6 vials', care: '바디 탄력 케어', color: '#1F6FC5', use: '바디 · 얼굴', point: 'PDRN과 펩타이드 · 베타글루칸 · 브로멜라인 · 카르니틴을 담아, 탄력이 떨어져 보이는 피부를 탄탄하게 가꾸는 바디 탄력 케어 앰플입니다.', tip: '바디는 단발 샷으로 한 번 쏘고 옮기며, 실린더를 넉넉히 준비하세요.', keys: [['PDRN', 'Sodium DNA', '피부 컨디션을 건강하게 가꿔 주는 핵심 원료'], ['아세틸헥사펩타이드-8', 'Acetyl Hexapeptide-8', '피부를 탄탄하고 매끄럽게 정돈'], ['베타글루칸', 'Beta-Glucan', '피부에 수분을 채워 촉촉하게 유지'], ['브로멜라인', 'Bromelain', '묵은 각질을 정돈해 매끄러운 피부결로'], ['카르니틴', 'Carnitine', '바디 피부를 탄탄해 보이게 가꿔 줌']] },
   { code: 'CS', name: 'Clear Skin Solution', vol: '5ml × 6 vials', care: '맑은 피부톤 케어', color: '#5B6472', use: '얼굴 · 목', point: 'PDRN과 비타민C 유도체 · 나이아신아마이드 · 글루타치온 · 알부틴을 담아, 칙칙해 보이는 피부톤을 맑고 균일하게 가꿔 주는 톤 케어 앰플입니다.', tip: '관리 후에는 자외선 차단제를 꼭 바르도록 안내하세요.', keys: [['PDRN', 'Sodium DNA', '피부 컨디션을 건강하게 가꿔 주는 핵심 원료'], ['비타민C 유도체', 'Vitamin C Derivative', '칙칙해 보이는 피부에 생기를 더해 줌'], ['나이아신아마이드', 'Niacinamide', '피부톤을 고르고 매끄럽게 정돈'], ['글루타치온', 'Glutathione', '맑고 화사해 보이는 피부로 가꿔 줌'], ['알부틴', 'Arbutin', '고르지 않아 보이는 피부톤을 균일하게 정돈']] },
   { code: 'HS', name: 'Hair Strengthening Solution', vol: '3ml × 6 vials', care: '두피 · 모발 케어', color: '#1E2A5E', use: '두피 (두피 모드)', point: 'PDRN과 PVM/MA 코폴리머 · 가수분해 콜라겐 · 펩타이드 · 알란토인을 담아, 건조한 두피는 촉촉하게, 모발은 윤기 있게 가꾸는 두피 · 모발 케어 앰플입니다.', tip: '두피에 쓸 때는 본체를 두피 모드로 바꾸고 시작하세요.', keys: [['PDRN', 'Sodium DNA', '두피 컨디션을 건강하게 가꿔 주는 핵심 원료'], ['PVM/MA 코폴리머', 'PVM/MA Copolymer', '두피 · 모발에 얇은 막을 만들어 촉촉함 유지'], ['가수분해 콜라겐', 'Hydrolyzed Collagen', '모발에 수분과 윤기를 더해 매끄럽게 정돈'], ['아세틸헥사펩타이드-8', 'Acetyl Hexapeptide-8', '두피 피부결을 탄탄하고 매끄럽게 정돈'], ['알란토인', 'Allantoin', '건조한 두피를 촉촉하고 편안하게 진정']] },
-  { code: 'MS', name: 'Moisturizing Glow Solution', vol: '3ml × 6 vials', care: '보습 · 윤기 케어', color: '#D9622B', point: '건조한 피부에 수분을 채워 촉촉하고 윤기 있게 가꾸는 보습 케어 앰플입니다.' },
+  // MS: 대표 성분은 대표님 상세페이지(07_자료실/…/20260626/아톤플러스MS.png) 핵심성분 중 전성분 표시에 있는 것만 (Hyaluronic Acid는 전성분에 없어 뺌)
+  { code: 'MS', name: 'Moisturizing Glow Solution', vol: '3ml × 6 vials', care: '보습 · 윤기 케어', color: '#D9622B', use: '얼굴', point: 'PDRN과 히알루론산나트륨 · 올리고펩타이드-29 · 아데노신을 담아, 건조한 피부를 촉촉하고 윤기 있게 가꾸는 보습 케어 앰플입니다.', tip: '난방으로 당김을 느끼는 겨울철 고객에게 먼저 제안하세요.', keys: [['PDRN', 'Sodium DNA', '피부 컨디션을 건강하게 가꿔 주는 핵심 원료'], ['히알루론산나트륨', 'Sodium Hyaluronate', '촉촉한 막을 만들어 피부 수분을 지켜 줌'], ['올리고펩타이드-29', 'Oligopeptide-29', '피부에 생기를 더해 윤기 있게 가꿔 줌'], ['아데노신', 'Adenosine', '건조해진 피부결을 매끄럽게 정돈']] },
   { code: 'FS', name: 'Firming & Elasticity Solution', vol: '2ml × 6 vials', care: '탄력 케어', color: '#B08A2E', point: '탄력이 떨어져 보이는 피부를 탄탄하고 매끄럽게 가꾸는 탄력 케어 앰플입니다.' },
 ];
 
@@ -192,7 +193,7 @@ export const ampouleIngredients = {
   LS: ['PDRN (Sodium DNA)', 'Acetyl Hexapeptide-8', 'Beta-Glucan', 'Bromelain', 'Carnitine'],
   CS: ['PDRN (Sodium DNA)', 'Vitamin C Derivative', 'Niacinamide', 'Glutathione', 'Arbutin'],
   HS: ['PDRN (Sodium DNA)', 'PVM/MA Copolymer', 'Hydrolyzed Collagen', 'Acetyl Hexapeptide-8', 'Allantoin'],
-  MS: ['PDRN (Sodium DNA)'],
+  MS: ['PDRN (Sodium DNA)', 'Sodium Hyaluronate', 'Oligopeptide-29', 'Adenosine'],
   FS: ['PDRN (Sodium DNA)'],
 };
 
