@@ -17,12 +17,12 @@ approved: true
 
 | 앰플 | 관리 목적 | 주로 쓰는 부위 | 용량 |
 |---|---|---|---|
-| **RS** Relief | 민감 피부 진정 케어 | 얼굴 · 목 | 5ml × 6 |
-| **LS** Firming Solution | 바디 탄력 케어 | 바디 · 얼굴 | 5ml × 6 |
-| **CS** Clear Skin | 맑은 피부톤 케어 | 얼굴 · 목 | 5ml × 6 |
-| **HS** Hair Strengthening | 두피 · 모발 케어 | 두피 (두피 모드) | 2ml × 6 |
-| **MS** Moisturizing Glow | 보습 · 윤기 케어 | 얼굴 | 3ml × 6 |
-| **FS** Firming & Elasticity | 탄력 케어 | 얼굴 | 2ml × 6 |
+| **RS** Relief | 민감 피부 진정 케어 | 얼굴 · 목 | 5ml × 6 vials |
+| **LS** Firming Solution | 바디 탄력 케어 | 바디 · 얼굴 | 5ml × 6 vials |
+| **CS** Clear Skin | 맑은 피부톤 케어 | 얼굴 · 목 | 5ml × 6 vials |
+| **HS** Hair Strengthening | 두피 · 모발 케어 | 두피 (두피 모드) | 3ml × 6 vials |
+| **MS** Moisturizing Glow | 보습 · 윤기 케어 | 얼굴 | 3ml × 6 vials |
+| **FS** Firming & Elasticity | 탄력 케어 | 얼굴 | 2ml × 6 vials |
 
 ## 고객 말로 고르기
 
