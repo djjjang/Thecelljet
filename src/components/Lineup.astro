@@ -237,9 +237,9 @@ const keySpecs = L.keySpecs.map(([l, v, d]) => ({ l, v, d }));
   .amp-dl dt { font-weight: 800; color: var(--ink-3); font-size: 14.5px; }
   .amp-dl dd { margin: 0; font-weight: 700; }
   .amp-keys { list-style: none; margin: 0; padding: 0; display: grid; gap: 8px; }
-  .amp-keys li { display: grid; grid-template-columns: 150px 1fr; gap: 12px; align-items: center; padding-bottom: 8px; border-bottom: 1px dashed var(--line); }
+  .amp-keys li { display: grid; grid-template-columns: 172px 1fr; gap: 12px; align-items: center; padding-bottom: 8px; border-bottom: 1px dashed var(--line); }
   .amp-keys li:last-child { border-bottom: 0; padding-bottom: 0; }
-  .amp-keys b { color: var(--c); font-weight: 800; line-height: 1.25; }
+  .amp-keys b { color: var(--c); font-weight: 800; line-height: 1.25; word-break: keep-all; }
   .amp-keys small { display: block; font: 600 12px var(--font-latin); color: var(--ink-3); }
   .amp-tip { color: var(--ink-2, #334155); }
   @media (max-width: 760px) { .amp-keys li { grid-template-columns: 1fr; gap: 2px; } }
