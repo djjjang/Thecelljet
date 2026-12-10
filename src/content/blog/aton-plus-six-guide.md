@@ -22,7 +22,7 @@ approved: true
 | **CS** Clear Skin | 맑은 피부톤 케어 | 얼굴 · 목 | 5ml × 6 vials |
 | **HS** Hair Strengthening | 두피 · 모발 케어 | 두피 (두피 모드) | 3ml × 6 vials |
 | **MS** Moisturizing Glow | 보습 · 윤기 케어 | 얼굴 | 3ml × 6 vials |
-| **FS** Firming & Elasticity | 탄력 케어 | 얼굴 | 2ml × 6 vials |
+| **FS** Firming & Elasticity | 탄력 케어 | 얼굴 · 목 | 2ml × 6 vials |
 
 ## 고객 말로 고르기
 
