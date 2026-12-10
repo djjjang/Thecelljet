@@ -159,7 +159,8 @@ export default {
     ampCare: 'Care focus', ampVol: 'Volume', ampIngr: 'Key ingredients',
     ampMore: 'and more (see product label for the full list)',
     ampNote: 'All ATON PLUS ampoules contain PDRN (Sodium DNA). Please check the product label for full ingredients and directions.',
-    accNote: '※ The syringe, adapter and syringe cap are also compatible with standard products. Consumables such as cartridges, ampoules and cables are not covered by the warranty.',
+    accTitle: 'THE CELLJET consumables',
+    accNote: '※ The cylinder, adapter and cylinder cap are also compatible with standard products. Consumables such as cartridges, ampoules and cables are not covered by the warranty.',
     ampPoint: 'Care point', ampUse: 'Main areas',
     ampHowTitle: 'How to use the ampoules',
     ampHow: [
@@ -175,9 +176,9 @@ export default {
   ampoules: ko.ampoules.map((a) => ({ ...a, use: { CS: 'Face · neck', HS: 'Scalp (Scalp mode)', LS: 'Body · face', RS: 'Face · neck' }[a.code], point: { CS: 'With arbutin, glutathione and niacinamide, it helps dull-looking skin look clearer and more even.', FS: 'A firmness care ampoule that helps skin look firmer and smoother.', HS: 'With hydrolyzed collagen and allantoin, it moisturizes a dry scalp and adds shine to hair.', LS: 'With acetyl hexapeptide-8, bromelain and carnitine, it helps skin look firmer.', MS: 'A moisture care ampoule that hydrates dry skin for a dewy glow.', RS: 'With centella, chaenomeles and peony extracts, it soothes dry, sensitive skin.' }[a.code], care: { CS: 'Clear skin-tone care', FS: 'Firmness care', HS: 'Scalp & hair care', LS: 'Body firmness care', MS: 'Moisture & glow care', RS: 'Soothing care for sensitive skin' }[a.code] })),
   ampouleIngredients,
   accessories: [
-    { ...ko.accessories[0], name: 'Syringe (0.5 cc)', desc: '0.5 cc cartridge that holds the ampoule' },
-    { ...ko.accessories[1], name: 'Adapter', desc: 'Dedicated THE CELLJET accessory' },
-    { ...ko.accessories[2], name: 'Syringe cap', desc: 'Dedicated THE CELLJET accessory' },
+    { ...ko.accessories[0], name: 'Cylinder', desc: 'Single-use 0.5 mL cylinder that holds the ampoule' },
+    { ...ko.accessories[1], name: 'Adapter', desc: 'Connects the ampoule vial to the cylinder' },
+    { ...ko.accessories[2], name: 'Cylinder cap', desc: 'Seals the filled cylinder' },
   ],
   specSheet: [
     ['Product', 'Cosmetic Delivery System'],

@@ -196,9 +196,10 @@ export const ampouleIngredients = {
 };
 
 export const accessories = [
-  { img: '/images/acc-syringe.webp', name: '전용 실린지 (0.5cc)', desc: '앰플을 담는 0.5cc 카트리지' },
-  { img: '/images/acc-adapter.webp', name: '전용 어댑터', desc: '더셀젯 맞춤 전용 부속품' },
-  { img: '/images/acc-cap.webp', name: '전용 실린지 캡', desc: '더셀젯 맞춤 전용 부속품' },
+  // 2026-12-10 카이 요청: 사진·이름을 카이가 준 이미지대로 (구성·개수는 사이트에 안 씀 — 카이 결정, 구성 안내는 별도 이미지)
+  { img: '/images/acc-syringe.webp', name: '실린더', desc: '앰플을 담는 0.5mL 일회용 실린더' },
+  { img: '/images/acc-adapter.webp', name: '어댑터', desc: '앰플 바이알과 실린더를 연결' },
+  { img: '/images/acc-cap.webp', name: '실린더 캡', desc: '충전한 실린더를 막는 캡' },
 ];
 
 // 전후 비교 사례. ⚠️ 아래 항목이 모두 채워지고 consent가 true인 사례만 화면에 나온다

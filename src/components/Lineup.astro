@@ -100,10 +100,13 @@ const keySpecs = L.keySpecs.map(([l, v, d]) => ({ l, v, d }));
 
     <!-- 부속품 -->
     <div class="panel card" id="panel-acc" role="tabpanel" aria-labelledby="tab-acc" hidden>
+      <div class="acc-head">
+        <h3 class="acc-title"><img src="/images/logo-sumi.webp" alt="SUMI" width="69" height="40" /><span>{L.accTitle}</span></h3>
+      </div>
       <div class="acc-grid">
         {accessories.map((a) => (
           <div class="acc">
-            <img src={a.img} alt={a.name} loading="lazy" width="368" height="368" />
+            <div class="acc-ph"><img src={a.img} alt={a.name} loading="lazy" width="600" height="600" /></div>
             <h3>{a.name}</h3>
             <p>{a.desc}</p>
           </div>
@@ -247,11 +250,15 @@ const keySpecs = L.keySpecs.map(([l, v, d]) => ({ l, v, d }));
   .amp-note { margin-top: 18px; font-size: 14px; color: var(--ink-3); }
 
   /* 부속품 */
-  .acc-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; padding: 36px; }
+  .acc-head { padding: 36px 36px 0; text-align: center; }
+  .acc-title { display: flex; align-items: center; justify-content: center; gap: 14px; font-size: 30px; font-weight: 900; letter-spacing: -.02em; }
+  .acc-title img { height: 40px; width: auto; }
+  .acc-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; padding: 32px 36px 36px; }
   .acc { text-align: center; }
-  .acc img { width: 180px; margin: 0 auto 14px; border-radius: 50%; transition: transform .3s; }
-  .acc:hover img { transform: translateY(-4px); }
-  .acc h3 { font-size: 18px; }
+  .acc-ph { border: 1px solid #cbd5e1; background: #fff; margin-bottom: 14px; overflow: hidden; }
+  .acc-ph img { display: block; width: 100%; height: auto; transition: transform .3s; }
+  .acc:hover .acc-ph img { transform: scale(1.03); }
+  .acc h3 { display: inline-block; min-width: 72%; padding: 9px 16px; background: #129fdc; color: #fff; font-size: 18px; font-weight: 800; }
   .acc p { color: var(--ink-3); font-size: 15px; }
   .acc-note { padding: 0 36px 32px; font-size: 14px; color: var(--ink-3); text-align: center; }
 
@@ -276,6 +283,9 @@ const keySpecs = L.keySpecs.map(([l, v, d]) => ({ l, v, d }));
     .amp-btn { padding: 8px 10px; }
     .amp-dl div { grid-template-columns: 1fr; gap: 2px; }
     .acc-grid { grid-template-columns: 1fr; padding: 24px; }
+    .acc-head { padding: 24px 24px 0; }
+    .acc-title { font-size: 24px; }
+    .acc-ph { max-width: 320px; margin: 0 auto 14px; }
     .acc-note { padding: 0 24px 24px; }
     .spec-tbl th, .spec-tbl td { padding: 10px 14px; }
   }

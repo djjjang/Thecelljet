@@ -159,7 +159,8 @@ export default {
     ampCare: '护理方向', ampVol: '规格', ampIngr: '主要成分',
     ampMore: '等（完整成分请见产品标签）',
     ampNote: '所有 ATON PLUS 安瓶均含 PDRN（Sodium DNA）。完整成分及使用方法请以产品标签为准。',
-    accNote: '※ 专用注射管、转接头和注射管盖也可与市售产品通用。安瓶管、安瓶、线缆等耗材不在保修范围内。',
+    accTitle: 'THE CELLJET 耗材',
+    accNote: '※ 专用安瓶管、转接头和安瓶管盖也可与市售产品通用。安瓶管、安瓶、线缆等耗材不在保修范围内。',
     ampPoint: '护理要点', ampUse: '主要部位',
     ampHowTitle: '安瓶使用步骤',
     ampHow: [
@@ -175,9 +176,9 @@ export default {
   ampoules: ko.ampoules.map((a) => ({ ...a, use: { CS: '面部 · 颈部', HS: '头皮（头皮模式）', LS: '身体 · 面部', RS: '面部 · 颈部' }[a.code], point: { CS: '含熊果苷、谷胱甘肽、烟酰胺，让暗沉的肤色看起来更净透均匀。', FS: '紧致护理安瓶，让肌肤看起来更紧致平滑。', HS: '含水解胶原蛋白、尿囊素，滋润干燥头皮，为头发增添光泽。', LS: '含乙酰基六肽-8、菠萝蛋白酶、肉碱，让肌肤看起来更紧致。', MS: '为干燥肌肤补水，打造水润光泽的保湿护理安瓶。', RS: '含积雪草、木瓜、芍药提取物，舒缓干燥敏感的肌肤。' }[a.code], care: { CS: '净透肤色护理', FS: '紧致护理', HS: '头皮 · 头发护理', LS: '身体紧致护理', MS: '保湿 · 光泽护理', RS: '敏感肌舒缓护理' }[a.code] })),
   ampouleIngredients,
   accessories: [
-    { ...ko.accessories[0], name: '专用注射管（0.5cc）', desc: '盛装安瓶的 0.5cc 安瓶管' },
-    { ...ko.accessories[1], name: '专用转接头', desc: 'THE CELLJET 专用配件' },
-    { ...ko.accessories[2], name: '专用注射管盖', desc: 'THE CELLJET 专用配件' },
+    { ...ko.accessories[0], name: '安瓶管', desc: '盛装安瓶的 0.5mL 一次性安瓶管' },
+    { ...ko.accessories[1], name: '转接头', desc: '连接安瓶瓶与安瓶管' },
+    { ...ko.accessories[2], name: '安瓶管盖', desc: '封住已灌装的安瓶管' },
   ],
   specSheet: [
     ['产品名称', 'Cosmetic Delivery System'],
