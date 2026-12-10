@@ -82,12 +82,12 @@ export const components = [
 
 // 아톤플러스 앰플: 제품명·용량만 사실로 표기. 관리 목적은 순한 표현으로 (효능 주장 금지)
 export const ampoules = [
-  { code: 'CS', name: 'Clear Skin Solution', vol: '5ml × 6 vial', care: '맑은 피부톤 케어', color: '#5B6472', use: '얼굴 · 목', point: '알부틴 · 글루타치온 · 나이아신아마이드를 담아, 칙칙해 보이는 피부톤을 맑고 균일하게 가꿔 줍니다.' },
-  { code: 'FS', name: 'Firming & Elasticity Solution', vol: '2ml × 6 vial', care: '탄력 케어', color: '#B08A2E', point: '탄력이 떨어져 보이는 피부를 탄탄하고 매끄럽게 가꾸는 탄력 케어 앰플입니다.' },
-  { code: 'HS', name: 'Hair Strengthening Solution', vol: '2ml × 6 vial', care: '두피 · 모발 케어', color: '#1E2A5E', use: '두피 (두피 모드)', point: '가수분해 콜라겐 · 알란토인을 담아, 건조한 두피를 촉촉하게 정돈하고 모발에 윤기를 더해 줍니다.' },
-  { code: 'LS', name: 'Lifting & Firming Solution', vol: '5ml × 6 vial', care: '바디 탄력 케어', color: '#1F6FC5', use: '바디 · 얼굴', point: '헥사펩타이드-8 · 브로멜라인 · 카르니틴을 담아, 탄력이 떨어져 보이는 피부를 탄탄하게 가꿔 줍니다.' },
-  { code: 'MS', name: 'Moisturizing Glow Solution', vol: '3ml × 6 vial', care: '보습 · 윤기 케어', color: '#D9622B', point: '건조한 피부에 수분을 채워 촉촉하고 윤기 있게 가꾸는 보습 케어 앰플입니다.' },
   { code: 'RS', name: 'Relief Solution', vol: '5ml × 6 vial', care: '민감 피부 진정 케어', color: '#C62A35', use: '얼굴 · 목', point: '병풀 · 모과 · 작약 추출물을 담아, 건조하고 예민해진 피부를 편안하게 진정시켜 줍니다.' },
+  { code: 'LS', name: 'Lifting & Firming Solution', vol: '5ml × 6 vial', care: '바디 탄력 케어', color: '#1F6FC5', use: '바디 · 얼굴', point: '헥사펩타이드-8 · 브로멜라인 · 카르니틴을 담아, 탄력이 떨어져 보이는 피부를 탄탄하게 가꿔 줍니다.' },
+  { code: 'CS', name: 'Clear Skin Solution', vol: '5ml × 6 vial', care: '맑은 피부톤 케어', color: '#5B6472', use: '얼굴 · 목', point: '알부틴 · 글루타치온 · 나이아신아마이드를 담아, 칙칙해 보이는 피부톤을 맑고 균일하게 가꿔 줍니다.' },
+  { code: 'HS', name: 'Hair Strengthening Solution', vol: '2ml × 6 vial', care: '두피 · 모발 케어', color: '#1E2A5E', use: '두피 (두피 모드)', point: '가수분해 콜라겐 · 알란토인을 담아, 건조한 두피를 촉촉하게 정돈하고 모발에 윤기를 더해 줍니다.' },
+  { code: 'MS', name: 'Moisturizing Glow Solution', vol: '3ml × 6 vial', care: '보습 · 윤기 케어', color: '#D9622B', point: '건조한 피부에 수분을 채워 촉촉하고 윤기 있게 가꾸는 보습 케어 앰플입니다.' },
+  { code: 'FS', name: 'Firming & Elasticity Solution', vol: '2ml × 6 vial', care: '탄력 케어', color: '#B08A2E', point: '탄력이 떨어져 보이는 피부를 탄탄하고 매끄럽게 가꾸는 탄력 케어 앰플입니다.' },
 ];
 
 export const safety = [
@@ -148,7 +148,7 @@ export const faqs = [
   },
   {
     q: '어떤 앰플을 사용하나요?',
-    a: '더셀젯 전용 아톤플러스(ATON PLUS) 앰플 6종(CS, FS, HS, LS, MS, RS)이 있습니다. 0.5mL 전용 실린더, 어댑터, 캡을 사용하며 시중 제품과도 호환됩니다.',
+    a: '더셀젯 전용 아톤플러스(ATON PLUS) 앰플 6종(RS, LS, CS, HS, MS, FS)이 있습니다. 0.5mL 전용 실린더, 어댑터, 캡을 사용하며 시중 제품과도 호환됩니다.',
   },
   {
     q: '보증과 A/S는 어떻게 되나요?',
@@ -187,12 +187,12 @@ export const specSheet = [
 
 // 앰플 주요 원료: 소개서 p.28~32에 적힌 원료명만 (효능 문구 없음). FS·MS는 소개서에 원료표가 없음
 export const ampouleIngredients = {
-  CS: ['PDRN (Sodium DNA)', 'Vitamin C Derivative', 'Niacinamide', 'Glutathione', 'Arbutin'],
-  FS: ['PDRN (Sodium DNA)'],
-  HS: ['PDRN (Sodium DNA)', 'PVM/MA Copolymer', 'Hydrolyzed Collagen', 'Acetyl Hexapeptide-8', 'Allantoin'],
-  LS: ['PDRN (Sodium DNA)', 'Acetyl Hexapeptide-8', 'Beta-Glucan', 'Bromelain', 'Carnitine'],
-  MS: ['PDRN (Sodium DNA)'],
   RS: ['PDRN (Sodium DNA)', 'Centella Asiatica Extract', 'Chaenomeles Sinensis Extract', 'Paeonia Lactiflora Extract'],
+  LS: ['PDRN (Sodium DNA)', 'Acetyl Hexapeptide-8', 'Beta-Glucan', 'Bromelain', 'Carnitine'],
+  CS: ['PDRN (Sodium DNA)', 'Vitamin C Derivative', 'Niacinamide', 'Glutathione', 'Arbutin'],
+  HS: ['PDRN (Sodium DNA)', 'PVM/MA Copolymer', 'Hydrolyzed Collagen', 'Acetyl Hexapeptide-8', 'Allantoin'],
+  MS: ['PDRN (Sodium DNA)'],
+  FS: ['PDRN (Sodium DNA)'],
 };
 
 export const accessories = [

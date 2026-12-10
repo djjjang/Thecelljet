@@ -239,7 +239,7 @@ export default {
     { q: 'Is it a medical device?', a: 'No. THE CELLJET is a cosmetic device and is not intended to diagnose or treat any disease. It is KC registered (electrical safety, EMC) and meets CE (LVD, EMC) requirements.' },
     { q: 'Who uses it, and where?', a: 'Trained professionals use it in skin care salons, aesthetic centers and clinic care rooms. As it delivers ampoules with pressure, user training is essential to use it correctly and efficiently, and training is provided with every installation.' },
     { q: 'Which areas can it be used on?', a: 'There are 4 modes — Face & Neck, Scalp, Body and Special (for high-performance ampoules) — each with 9 intensity levels. It is not used on the eyelids or close to the eyeball.' },
-    { q: 'Which ampoules does it use?', a: 'There are 6 dedicated ATON PLUS ampoules (CS, FS, HS, LS, MS, RS). It uses a 0.5 mL cylinder, adapter and cap, which are also compatible with standard products.' },
+    { q: 'Which ampoules does it use?', a: 'There are 6 dedicated ATON PLUS ampoules (RS, LS, CS, HS, MS, FS). It uses a 0.5 mL cylinder, adapter and cap, which are also compatible with standard products.' },
     { q: 'What about warranty and service?', a: 'Main parts such as electronics, the power unit and the solenoid are covered free of charge for 1 year from purchase. Consumables such as cylinders, ampoules and cables are excluded, and the warranty applies only to products from authorized channels. The handpiece lasts about 1,000,000 shots.' },
     { q: 'Can I see the device and get a consultation?', a: `Yes. Contact us by email (cuenter333@gmail.com), phone (${phone}), KakaoTalk channel "THE CELLJET", or the form below. We will arrange a demo and consultation.` },
   ],
