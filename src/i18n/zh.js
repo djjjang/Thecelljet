@@ -156,7 +156,7 @@ export default {
     ampHero: 'THE CELLJET 专用安瓶系列 · 6 款 · 均含 PDRN',
     ampPickAria: '选择安瓶',
     ampAlt: 'ATON PLUS {code} {name} 安瓶',
-    ampCare: '护理方向', ampVol: '规格', ampIngr: '主要成分',
+    ampKeys: '代表成分', ampTip: '护理提示', ampCare: '护理方向', ampVol: '规格', ampIngr: '主要成分',
     ampMore: '等（完整成分请见产品标签）',
     ampNote: '所有 ATON PLUS 安瓶均含 PDRN（Sodium DNA）。完整成分及使用方法请以产品标签为准。',
     accTitle: 'THE CELLJET 耗材',
@@ -173,7 +173,7 @@ export default {
     specTitle: 'THE CELLJET 完整规格', close: '关闭',
     specSrc: '来源：制造商使用说明书（SUMI THE CELLJET Cosmetic Delivery System User Manual）',
   },
-  ampoules: ko.ampoules.map((a) => ({ ...a, use: { CS: '面部 · 颈部', HS: '头皮（头皮模式）', LS: '身体 · 面部', RS: '面部 · 颈部' }[a.code], point: { CS: '含熊果苷、谷胱甘肽、烟酰胺，让暗沉的肤色看起来更净透均匀。', FS: '紧致护理安瓶，让肌肤看起来更紧致平滑。', HS: '含水解胶原蛋白、尿囊素，滋润干燥头皮，为头发增添光泽。', LS: '含乙酰基六肽-8、菠萝蛋白酶、肉碱，让肌肤看起来更紧致。', MS: '为干燥肌肤补水，打造水润光泽的保湿护理安瓶。', RS: '含积雪草、木瓜、芍药提取物，舒缓干燥敏感的肌肤。' }[a.code], care: { CS: '净透肤色护理', FS: '紧致护理', HS: '头皮 · 头发护理', LS: '身体紧致护理', MS: '保湿 · 光泽护理', RS: '敏感肌舒缓护理' }[a.code] })),
+  ampoules: ko.ampoules.map((a) => ({ ...a, ...(a.code === 'RS' ? { tip: "敏感肌顾客请从低档位、小范围开始。", keys: [["PDRN", "Sodium DNA", "让肌肤保持健康状态的核心成分"], ["积雪草提取物", "Centella Asiatica", "舒缓干燥敏感的肌肤"], ["木瓜提取物", "Chaenomeles Sinensis", "让粗糙肌肤恢复水润柔滑"], ["芍药提取物", "Paeonia Lactiflora", "让泛红的肌肤平静下来"]] } : {}), use: { CS: '面部 · 颈部', HS: '头皮（头皮模式）', LS: '身体 · 面部', RS: '面部 · 颈部' }[a.code], point: { CS: '含熊果苷、谷胱甘肽、烟酰胺，让暗沉的肤色看起来更净透均匀。', FS: '紧致护理安瓶，让肌肤看起来更紧致平滑。', HS: '含水解胶原蛋白、尿囊素，滋润干燥头皮，为头发增添光泽。', LS: '含乙酰基六肽-8、菠萝蛋白酶、肉碱，让肌肤看起来更紧致。', MS: '为干燥肌肤补水，打造水润光泽的保湿护理安瓶。', RS: '含 PDRN 与积雪草、木瓜、芍药提取物，舒缓干燥敏感肌肤的镇静护理安瓶。' }[a.code], care: { CS: '净透肤色护理', FS: '紧致护理', HS: '头皮 · 头发护理', LS: '身体紧致护理', MS: '保湿 · 光泽护理', RS: '敏感肌舒缓护理' }[a.code] })),
   ampouleIngredients,
   accessories: [
     { ...ko.accessories[0], name: '安瓶管', desc: '盛装安瓶的 0.5mL 一次性安瓶管' },

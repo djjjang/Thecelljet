@@ -156,7 +156,7 @@ export default {
     ampHero: 'Dedicated ampoule line for THE CELLJET · 6 types · all contain PDRN',
     ampPickAria: 'Choose an ampoule',
     ampAlt: 'ATON PLUS {code} {name} ampoule',
-    ampCare: 'Care focus', ampVol: 'Volume', ampIngr: 'Key ingredients',
+    ampKeys: 'Key ingredients', ampTip: 'Tip', ampCare: 'Care focus', ampVol: 'Volume', ampIngr: 'Key ingredients',
     ampMore: 'and more (see product label for the full list)',
     ampNote: 'All ATON PLUS ampoules contain PDRN (Sodium DNA). Please check the product label for full ingredients and directions.',
     accTitle: 'THE CELLJET consumables',
@@ -173,7 +173,7 @@ export default {
     specTitle: 'THE CELLJET Full Specifications', close: 'Close',
     specSrc: 'Source: Manufacturer user manual (SUMI THE CELLJET Cosmetic Delivery System User Manual)',
   },
-  ampoules: ko.ampoules.map((a) => ({ ...a, use: { CS: 'Face · neck', HS: 'Scalp (Scalp mode)', LS: 'Body · face', RS: 'Face · neck' }[a.code], point: { CS: 'With arbutin, glutathione and niacinamide, it helps dull-looking skin look clearer and more even.', FS: 'A firmness care ampoule that helps skin look firmer and smoother.', HS: 'With hydrolyzed collagen and allantoin, it moisturizes a dry scalp and adds shine to hair.', LS: 'With acetyl hexapeptide-8, bromelain and carnitine, it helps skin look firmer.', MS: 'A moisture care ampoule that hydrates dry skin for a dewy glow.', RS: 'With centella, chaenomeles and peony extracts, it soothes dry, sensitive skin.' }[a.code], care: { CS: 'Clear skin-tone care', FS: 'Firmness care', HS: 'Scalp & hair care', LS: 'Body firmness care', MS: 'Moisture & glow care', RS: 'Soothing care for sensitive skin' }[a.code] })),
+  ampoules: ko.ampoules.map((a) => ({ ...a, ...(a.code === 'RS' ? { tip: "For sensitive clients, start at a low level on a small area.", keys: [["PDRN", "Sodium DNA", "A key ingredient that keeps skin looking healthy"], ["Centella extract", "Centella Asiatica", "Calms dry, sensitive skin"], ["Chaenomeles extract", "Chaenomeles Sinensis", "Leaves rough skin moist and smooth"], ["Peony extract", "Paeonia Lactiflora", "Settles flushed-looking skin"]] } : {}), use: { CS: 'Face · neck', HS: 'Scalp (Scalp mode)', LS: 'Body · face', RS: 'Face · neck' }[a.code], point: { CS: 'With arbutin, glutathione and niacinamide, it helps dull-looking skin look clearer and more even.', FS: 'A firmness care ampoule that helps skin look firmer and smoother.', HS: 'With hydrolyzed collagen and allantoin, it moisturizes a dry scalp and adds shine to hair.', LS: 'With acetyl hexapeptide-8, bromelain and carnitine, it helps skin look firmer.', MS: 'A moisture care ampoule that hydrates dry skin for a dewy glow.', RS: 'With PDRN plus centella, chaenomeles and peony extracts, this soothing care ampoule calms dry, sensitive skin.' }[a.code], care: { CS: 'Clear skin-tone care', FS: 'Firmness care', HS: 'Scalp & hair care', LS: 'Body firmness care', MS: 'Moisture & glow care', RS: 'Soothing care for sensitive skin' }[a.code] })),
   ampouleIngredients,
   accessories: [
     { ...ko.accessories[0], name: 'Cylinder', desc: 'Single-use 0.5 mL cylinder that holds the ampoule' },

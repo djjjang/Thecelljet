@@ -84,7 +84,9 @@ const keySpecs = L.keySpecs.map(([l, v, d]) => ({ l, v, d }));
                 {a.point && <div><dt>{L.ampPoint}</dt><dd class="amp-point">{a.point}</dd></div>}
                 {a.use && <div><dt>{L.ampUse}</dt><dd>{a.use}</dd></div>}
                 <div><dt>{L.ampVol}</dt><dd>{a.vol}</dd></div>
-                <div><dt>{L.ampIngr}</dt><dd class="ingr">{ampouleIngredients[a.code].map((x) => <span>{x}</span>)}{ampouleIngredients[a.code].length === 1 && <span class="wrap">{L.ampMore}</span>}</dd></div>
+                {a.keys && <div><dt>{L.ampKeys}</dt><dd><ul class="amp-keys">{a.keys.map(([k, en, d]) => <li><b>{k}<small>{en}</small></b><span>{d}</span></li>)}</ul></dd></div>}
+                {a.tip && <div><dt>{L.ampTip}</dt><dd class="amp-tip">{a.tip}</dd></div>}
+                {!a.keys && <div><dt>{L.ampIngr}</dt><dd class="ingr">{ampouleIngredients[a.code].map((x) => <span>{x}</span>)}{ampouleIngredients[a.code].length === 1 && <span class="wrap">{L.ampMore}</span>}</dd></div>}
               </dl>
               <p class="amp-note">{L.ampNote}</p>
             </article>
@@ -234,6 +236,13 @@ const keySpecs = L.keySpecs.map(([l, v, d]) => ({ l, v, d }));
   .amp-dl div { display: grid; grid-template-columns: 110px 1fr; gap: 12px; padding: 14px 16px; border-radius: 12px; background: #f8fafc; border: 1px solid var(--line); }
   .amp-dl dt { font-weight: 800; color: var(--ink-3); font-size: 14.5px; }
   .amp-dl dd { margin: 0; font-weight: 700; }
+  .amp-keys { list-style: none; margin: 0; padding: 0; display: grid; gap: 8px; }
+  .amp-keys li { display: grid; grid-template-columns: 150px 1fr; gap: 12px; align-items: center; padding-bottom: 8px; border-bottom: 1px dashed var(--line); }
+  .amp-keys li:last-child { border-bottom: 0; padding-bottom: 0; }
+  .amp-keys b { color: var(--c); font-weight: 800; line-height: 1.25; }
+  .amp-keys small { display: block; font: 600 12px var(--font-latin); color: var(--ink-3); }
+  .amp-tip { color: var(--ink-2, #334155); }
+  @media (max-width: 760px) { .amp-keys li { grid-template-columns: 1fr; gap: 2px; } }
   .ingr { display: flex; flex-wrap: wrap; gap: 6px; }
   .ingr span { white-space: nowrap; padding: 3px 10px; border-radius: 999px; background: #fff; border: 1px solid var(--line); font: 600 13.5px var(--font-latin); }
   .ingr span.wrap { white-space: normal; padding: 3px 0; border: 0; background: none; font: 600 13.5px inherit; color: var(--ink-3); }

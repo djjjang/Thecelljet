@@ -82,7 +82,8 @@ export const components = [
 
 // 아톤플러스 앰플: 제품명·용량만 사실로 표기. 관리 목적은 순한 표현으로 (효능 주장 금지)
 export const ampoules = [
-  { code: 'RS', name: 'Relief Solution', vol: '5ml × 6 vial', care: '민감 피부 진정 케어', color: '#C62A35', use: '얼굴 · 목', point: '병풀 · 모과 · 작약 추출물을 담아, 건조하고 예민해진 피부를 편안하게 진정시켜 줍니다.' },
+  // RS: 2026-12-10 카이 요청으로 대표 성분 설명 추가 (참고 자료의 재건·항염·혈관·재생·미백 표현은 빼고 화장품 문구로)
+  { code: 'RS', name: 'Relief Solution', vol: '5ml × 6 vial', care: '민감 피부 진정 케어', color: '#C62A35', use: '얼굴 · 목', point: 'PDRN과 병풀 · 모과 · 작약 추출물을 담아, 건조하고 예민해진 피부를 편안하게 진정시켜 주는 진정 케어 앰플입니다.', tip: '예민한 고객은 낮은 단계 · 좁은 부위부터 시작하세요.', keys: [['PDRN', 'Sodium DNA', '피부 컨디션을 건강하게 가꿔 주는 핵심 원료'], ['병풀 추출물', 'Centella Asiatica', '건조하고 예민해진 피부를 편안하게 진정'], ['모과 추출물', 'Chaenomeles Sinensis', '거칠어진 피부를 촉촉하고 부드럽게 정돈'], ['작약 추출물', 'Paeonia Lactiflora', '달아오른 피부를 차분하게 가라앉혀 정돈']] },
   { code: 'LS', name: 'Lifting & Firming Solution', vol: '5ml × 6 vial', care: '바디 탄력 케어', color: '#1F6FC5', use: '바디 · 얼굴', point: '헥사펩타이드-8 · 브로멜라인 · 카르니틴을 담아, 탄력이 떨어져 보이는 피부를 탄탄하게 가꿔 줍니다.' },
   { code: 'CS', name: 'Clear Skin Solution', vol: '5ml × 6 vial', care: '맑은 피부톤 케어', color: '#5B6472', use: '얼굴 · 목', point: '알부틴 · 글루타치온 · 나이아신아마이드를 담아, 칙칙해 보이는 피부톤을 맑고 균일하게 가꿔 줍니다.' },
   { code: 'HS', name: 'Hair Strengthening Solution', vol: '2ml × 6 vial', care: '두피 · 모발 케어', color: '#1E2A5E', use: '두피 (두피 모드)', point: '가수분해 콜라겐 · 알란토인을 담아, 건조한 두피를 촉촉하게 정돈하고 모발에 윤기를 더해 줍니다.' },

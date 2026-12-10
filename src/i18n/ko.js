@@ -139,7 +139,7 @@ export default {
     ampHero: '더셀젯 전용 앰플 라인 · 6종 · 모든 제품 PDRN 함유',
     ampPickAria: '앰플 선택',
     ampAlt: '아톤플러스 {code} {name} 앰플',
-    ampCare: '관리 목적', ampVol: '용량', ampIngr: '주요 원료',
+    ampKeys: '대표 성분', ampTip: '관리 팁', ampCare: '관리 목적', ampVol: '용량', ampIngr: '주요 원료',
     ampMore: '외 (전 성분은 제품 표시 사항 참고)',
     ampNote: '모든 아톤플러스 앰플에는 PDRN(Sodium DNA)이 들어 있습니다. 자세한 전 성분과 사용법은 제품 표시 사항을 확인해 주세요.',
     accTitle: '더셀젯 소모품',
