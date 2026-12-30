@@ -149,7 +149,7 @@ export default {
       '指尖触控即可开关振动与蓝色 LED',
       '约 70℃ 过热自动停止、压力检测、使用记录、PIN 锁定',
     ],
-    chips: ['韩国 KC 登记', 'CE（LVD · EMC）', 'RoHS', '专利 3 项', '1 年保修'],
+    chips: ['韩国 KC 登记', 'CE（LVD · EMC）', '专利 3 项', '1 年保修'],
     ampHeroAlt: 'ATON PLUS 安瓶 6 款：LS、MS、CS、RS、HS、FS',
     ampHero: 'THE CELLJET 专用安瓶系列 · 6 款 · 均含 PDRN',
     ampPickAria: '选择安瓶',
@@ -198,7 +198,7 @@ export default {
     ['保护功能', '智能稳定 · 温度监测（约 70℃ 自动停止）'],
     ['手柄寿命', '约 100 万次'],
     ['安全等级', 'Class I / Type B'],
-    ['认证', '韩国 KC 登记（R-R-IL6-SUMI THE CELLJET）、CE（LVD · EMC）、RoHS'],
+    ['认证', '韩国 KC 登记（R-R-IL6-SUMI THE CELLJET）、CE（LVD · EMC）'],
     ['保修', '自购买之日起 12 个月（耗材除外）'],
   ],
 
@@ -218,8 +218,7 @@ export default {
   certs: [
     { ...ko.certs[0], title: '韩国 KC 登记', org: '电气安全 · 电磁兼容（韩国）', desc: '符合 K 60335-1 / K 60335-2-23 标准的电气安全与电磁兼容要求。' },
     { ...ko.certs[1], org: '欧盟低电压指令 · 电磁兼容指令', desc: '按照欧盟电气安全及电磁兼容标准设计制造。' },
-    { ...ko.certs[2], org: '有害物质限制指令', desc: '符合有害物质使用限制要求。' },
-    { ...ko.certs[3], badge: '专利', title: '注册专利 3 项', org: '韩国知识产权局', num: '第 10-2290085 号 · 第 10-2290090 号 · 第 10-2931832 号', desc: '关于无针喷送方式的注册专利。' },
+    { ...ko.certs[2], badge: '专利', title: '注册专利 3 项', org: '韩国知识产权局', num: '第 10-2290085 号 · 第 10-2290090 号 · 第 10-2931832 号', desc: '关于无针喷送方式的注册专利。' },
   ],
   safetyTitle: '安全使用须知',
   safety: [

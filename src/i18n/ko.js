@@ -133,7 +133,7 @@ export default {
       '핸드피스 터치 센서로 진동 · 블루 LED를 손끝에서 켜고 끕니다',
       '약 70℃ 과열 자동 정지, 압력 점검, 사용 기록, PIN 잠금',
     ],
-    chips: ['KC 적합등록', 'CE (LVD · EMC)', 'RoHS', '특허 3건', '1년 보증'],
+    chips: ['KC 적합등록', 'CE (LVD · EMC)', '특허 3건', '1년 보증'],
     ampHeroAlt: '아톤플러스(ATON PLUS) 앰플 6종: LS, MS, CS, RS, HS, FS',
     ampHero: '더셀젯 전용 앰플 라인 · 6종 · 모든 제품 PDRN 함유',
     ampPickAria: '앰플 선택',

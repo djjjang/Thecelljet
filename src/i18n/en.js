@@ -149,7 +149,7 @@ export default {
       'Turn vibration and blue LED on or off with your fingertip',
       'Auto stop at about 70°C, pressure check, usage logs, PIN lock',
     ],
-    chips: ['KC registered', 'CE (LVD · EMC)', 'RoHS', '3 patents', '1-year warranty'],
+    chips: ['KC registered', 'CE (LVD · EMC)', '3 patents', '1-year warranty'],
     ampHeroAlt: 'ATON PLUS ampoules: LS, MS, CS, RS, HS, FS',
     ampHero: 'Dedicated ampoule line for THE CELLJET · 6 types · all contain PDRN',
     ampPickAria: 'Choose an ampoule',
@@ -198,7 +198,7 @@ export default {
     ['Protection', 'Smart stabilization · temperature monitoring (auto stop at about 70°C)'],
     ['Handpiece lifespan', 'Approx. 1,000,000 shots'],
     ['Safety class', 'Class I / Type B'],
-    ['Certifications', 'KC registered (R-R-IL6-SUMI THE CELLJET), CE (LVD · EMC), RoHS'],
+    ['Certifications', 'KC registered (R-R-IL6-SUMI THE CELLJET), CE (LVD · EMC)'],
     ['Warranty', '12 months from purchase (excluding consumables)'],
   ],
 
@@ -218,8 +218,7 @@ export default {
   certs: [
     { ...ko.certs[0], title: 'KC registered', org: 'Electrical safety · EMC (Korea)', desc: 'Meets electrical safety and electromagnetic compatibility requirements under K 60335-1 / K 60335-2-23.' },
     { ...ko.certs[1], org: 'EU Low Voltage · EMC Directives', desc: 'Designed and manufactured to EU electrical safety and EMC requirements.' },
-    { ...ko.certs[2], org: 'Restriction of Hazardous Substances', desc: 'Complies with restrictions on hazardous substances.' },
-    { ...ko.certs[3], badge: 'Patent', title: '3 registered patents', org: 'Korean Intellectual Property Office', num: 'No. 10-2290085 · No. 10-2290090 · No. 10-2931832', desc: 'Registered patents on needle-free delivery.' },
+    { ...ko.certs[2], badge: 'Patent', title: '3 registered patents', org: 'Korean Intellectual Property Office', num: 'No. 10-2290085 · No. 10-2290090 · No. 10-2931832', desc: 'Registered patents on needle-free delivery.' },
   ],
   safetyTitle: 'For safe use',
   safety: [

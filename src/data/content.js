@@ -115,13 +115,6 @@ export const certs = [
     desc: '유럽의 전기 안전, 전자파 적합성 기준에 맞춰 만든 제품입니다.',
   },
   {
-    badge: 'RoHS',
-    title: 'RoHS',
-    org: '유해물질 사용 제한 지침',
-    num: '2011/65/EU',
-    desc: '환경 유해물질 사용 제한 기준을 따릅니다.',
-  },
-  {
     badge: '특허',
     title: '특허 3건 등록',
     org: '대한민국 특허청 · 지식재산처',
@@ -182,7 +175,7 @@ export const specSheet = [
   ['보호 기능', '스마트 안정화 · 온도 감시 (약 70℃ 자동 정지)'],
   ['핸드피스 수명', '약 100만 샷'],
   ['안전 등급', 'Class I / Type B'],
-  ['인증', 'KC 적합등록(R-R-IL6-SUMI THE CELLJET), CE(LVD·EMC), RoHS'],
+  ['인증', 'KC 적합등록(R-R-IL6-SUMI THE CELLJET), CE(LVD·EMC)'],
   ['보증', '구입일로부터 12개월 (소모품 제외)'],
 ];
 
