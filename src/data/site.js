@@ -10,7 +10,6 @@ export const site = {
   company: '(주)채움엔터프라이즈', // 브랜드는 더셀젯, 수미뷰티는 이수미 대표 퍼스널 브랜드
   ceo: '이수미',
   bizNumber: '455-87-03095',
-  manufacturer: '아이레이저랩(I LASER LAB)',
   // 카카오톡 채널 'THE CELLJET'
   kakao: 'https://pf.kakao.com/_euxdmX',
   kakaoChat: 'https://pf.kakao.com/_euxdmX/chat',

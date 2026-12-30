@@ -24,7 +24,6 @@ export default {
     productAlt: ['THE CELLJET', '无针美容仪'],
     productDesc: '通过电磁驱动系统，无需针头即可将美容安瓶喷送至肌肤的专业美容仪',
     productCategory: '美容仪器',
-    manufacturerName: 'I LASER LAB（韩国）',
   },
 
   nav: [
@@ -50,9 +49,8 @@ export default {
     desc: ['THE CELLJET —— 无需针头即可喷送安瓶的专业美容仪。', '本产品为美容仪器，非医疗器械，不用于任何疾病的诊断或治疗。'],
     company: '公司', ceo: '代表', biz: '营业执照号（韩国）', tel: '电话', email: '邮箱', kakao: 'KakaoTalk 频道', mfr: '制造商',
     privacy: '隐私政策',
-    companyName: 'Chaeum Enterprise Co., Ltd.', ceoName: 'Sumi Lee', // 중문 표기 없음 → 영문 표기 사용 (카이 확인 2026-10-24)
+    companyName: 'Chaeum Enterprise Co., Ltd.',
     address: '韩国 京畿道 城南市 中院区 第一路 43, 502号（城南洞, 世宗大厦）',
-    manufacturer: 'I LASER LAB（韩国）',
   },
 
   hero: {
@@ -77,14 +75,14 @@ export default {
     cards: [
       ['无针喷送方式', '利用电磁力驱动柱塞，产生约 20~25MPa 的瞬间压力，通过直径约 130~150µm 的喷嘴喷出安瓶精华。'],
       ['专为专业人员设计', '具备分区模式、9 档强度、设置保存与使用记录，可按相同条件为每位顾客护理。'],
-      ['韩国研发 · 韩国制造', '由 I LASER LAB 在韩国研发并制造。自购买之日起，主要部件享受 1 年免费保修。'],
+      ['韩国研发 · 韩国制造', '在韩国研发并制造。自购买之日起，主要部件享受 1 年免费保修。'],
     ],
   },
 
   korea: {
     eyebrow: 'Made in Korea',
     title: '韩国研发，韩国制造',
-    lead: 'THE CELLJET 采用<strong>电磁驱动系统（Electromagnetic Drive System）</strong>：利用电磁力驱动柱塞，瞬间产生高压，将安瓶喷出。<br class="pc" /> 拥有 3 项专利，由 I LASER LAB 在韩国制造。',
+    lead: 'THE CELLJET 采用<strong>电磁驱动系统（Electromagnetic Drive System）</strong>：利用电磁力驱动柱塞，瞬间产生高压，将安瓶喷出。<br class="pc" /> 拥有 3 项专利，在韩国制造。',
     head: ['', '电磁驱动系统（Electromagnetic Drive System）'],
     rows: [
       ['原理', '利用电磁力驱动柱塞，瞬间产生高压，将安瓶喷出'],
@@ -183,7 +181,7 @@ export default {
   specSheet: [
     ['产品名称', 'Cosmetic Delivery System'],
     ['型号', 'SUMI THE CELLJET'],
-    ['制造商 · 产地', 'I LASER LAB · 韩国'],
+    ['产地', '韩国'],
     ['工作原理', '电磁驱动系统（Electromagnetic Drive System）'],
     ['喷射压力', '约 20~25 MPa'],
     ['脉冲时长', '7~17 ms（36 级控制）'],
@@ -226,7 +224,6 @@ export default {
   safetyTitle: '安全使用须知',
   safety: [
     '本产品为专业美容仪，仅限受过培训的专业人员使用。引进后请务必先完成使用培训。',
-    '请勿在眼睑上及眼球附近使用，面部护理时顾客与操作者均需佩戴护目镜。',
     '手柄温度达到约 70℃ 时会自动停止，休息 10~20 分钟后即可继续使用。',
     '手柄累计接近 100 万次时会显示更换提示。',
     '自购买之日起 1 年免费保修（耗材除外，仅限正规渠道产品）。',
@@ -235,10 +232,10 @@ export default {
 
   faqTitle: '常见问题',
   faqs: [
-    { q: 'THE CELLJET 是什么设备？', a: 'THE CELLJET 是一款专业美容仪（Cosmetic Delivery System），通过电磁驱动系统，无需针头即可将美容安瓶喷送至肌肤。由 I LASER LAB 在韩国研发并制造。' },
+    { q: 'THE CELLJET 是什么设备？', a: 'THE CELLJET 是一款专业美容仪（Cosmetic Delivery System），通过电磁驱动系统，无需针头即可将美容安瓶喷送至肌肤。在韩国研发并制造。' },
     { q: '它是医疗器械吗？', a: '不是。THE CELLJET 为美容仪器，不用于疾病的诊断或治疗。产品已取得韩国 KC 登记（电气安全、电磁兼容），并符合 CE（LVD、EMC）要求。' },
     { q: '由谁、在哪里使用？', a: '由受过培训的专业人员在皮肤管理店、美容中心及诊所护理室等场所使用。本设备以压力喷送安瓶，需经过使用培训才能正确、高效地使用，引进设备时将同时提供使用培训。' },
-    { q: '可以用于哪些部位？', a: '共有面颈、头皮、身体、特殊（用于高性能安瓶）4 种模式，每种模式可调 9 档强度。请勿在眼睑上及眼球附近使用。' },
+    { q: '可以用于哪些部位？', a: '共有面颈、头皮、身体、特殊（用于高性能安瓶）4 种模式，每种模式可调 9 档强度。请勿在眼球附近使用。' },
     { q: '使用哪些安瓶？', a: 'THE CELLJET 专用 ATON PLUS 安瓶共 6 款（RS、LS、CS、HS、MS、FS）。使用 0.5mL 专用安瓶管、转接头和管盖，也可与市售产品通用。' },
     { q: '保修与售后如何？', a: '自购买之日起，电子元件、电源部分、驱动部件等主要部件享受 1 年免费保修。安瓶管、安瓶、线缆等耗材除外，且仅适用于正规渠道购买的产品。手柄寿命约 100 万次。' },
     { q: '可以现场看设备并咨询吗？', a: `可以。请通过邮箱（cuenter333@gmail.com）、电话（${phone}）、KakaoTalk 频道「THE CELLJET」或下方咨询表单与我们联系，我们将为您安排设备演示与咨询。` },

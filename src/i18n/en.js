@@ -24,7 +24,6 @@ export default {
     productAlt: ['THE CELLJET', 'Needle-free cosmetic delivery system'],
     productDesc: 'Professional needle-free cosmetic device that delivers cosmetic ampoules onto the skin using an Electromagnetic Drive System',
     productCategory: 'Cosmetic device',
-    manufacturerName: 'I LASER LAB (Republic of Korea)',
   },
 
   nav: [
@@ -50,9 +49,8 @@ export default {
     desc: ['THE CELLJET — a professional cosmetic device that delivers ampoules without needles.', 'This product is a cosmetic device. It is not a medical device and is not intended to diagnose or treat any disease.'],
     company: 'Company', ceo: 'CEO', biz: 'Business Reg. No.', tel: 'Phone', email: 'Email', kakao: 'KakaoTalk channel', mfr: 'Manufacturer',
     privacy: 'Privacy Policy',
-    companyName: 'Chaeum Enterprise Co., Ltd.', ceoName: 'Sumi Lee', // 카이 확인 2026-10-24
+    companyName: 'Chaeum Enterprise Co., Ltd.',
     address: 'Room 502, Sejong Building, 43 Jeil-ro, Jungwon-gu, Seongnam-si, Gyeonggi-do, Republic of Korea',
-    manufacturer: 'I LASER LAB (Republic of Korea)',
   },
 
   hero: {
@@ -77,14 +75,14 @@ export default {
     cards: [
       ['Needle-free delivery', 'Electromagnetic force drives the plunger to create an instant pressure of about 20–25 MPa, spraying the ampoule through a nozzle of about 130–150 µm.'],
       ['Built for professionals', 'Area-specific modes, 9 intensity levels, saved settings and usage logs help you care for every client under the same conditions.'],
-      ['Researched, developed & made in Korea', 'Researched, developed and manufactured in Korea by I LASER LAB. Main parts are covered free of charge for 1 year from purchase.'],
+      ['Researched, developed & made in Korea', 'Researched, developed and manufactured in Korea. Main parts are covered free of charge for 1 year from purchase.'],
     ],
   },
 
   korea: {
     eyebrow: 'Made in Korea',
     title: 'Researched, developed and made in Korea',
-    lead: 'THE CELLJET uses an <strong>Electromagnetic Drive System</strong>: electromagnetic force drives the plunger and instantly creates high pressure to spray the ampoule.<br class="pc" /> Backed by 3 patents and manufactured in Korea by I LASER LAB.',
+    lead: 'THE CELLJET uses an <strong>Electromagnetic Drive System</strong>: electromagnetic force drives the plunger and instantly creates high pressure to spray the ampoule.<br class="pc" /> Backed by 3 patents and manufactured in Korea.',
     head: ['', 'Electromagnetic Drive System'],
     rows: [
       ['Principle', 'Electromagnetic force drives the plunger and instantly creates high pressure to spray the ampoule'],
@@ -183,7 +181,7 @@ export default {
   specSheet: [
     ['Product', 'Cosmetic Delivery System'],
     ['Model', 'SUMI THE CELLJET'],
-    ['Manufacturer · Origin', 'I LASER LAB · Republic of Korea'],
+    ['Origin', 'Republic of Korea'],
     ['Operating principle', 'Electromagnetic Drive System'],
     ['Jet pressure', 'Approx. 20–25 MPa'],
     ['Pulse duration', '7–17 ms (36-step control)'],
@@ -226,7 +224,6 @@ export default {
   safetyTitle: 'For safe use',
   safety: [
     'A professional cosmetic device to be used only by trained professionals. Please complete the user training before use.',
-    'Do not use on the eyelids or close to the eyeball. Both client and practitioner wear protective eyewear during facial care.',
     'The handpiece stops automatically at about 70°C and can be used again after 10–20 minutes of rest.',
     'A replacement notice appears as the handpiece approaches 1,000,000 shots.',
     '1-year free warranty from purchase (excluding consumables; authorized products only).',
@@ -235,10 +232,10 @@ export default {
 
   faqTitle: 'Frequently Asked Questions',
   faqs: [
-    { q: 'What is THE CELLJET?', a: 'THE CELLJET is a professional cosmetic device (Cosmetic Delivery System) that delivers cosmetic ampoules onto the skin without needles, using an Electromagnetic Drive System. It is researched, developed and manufactured in Korea by I LASER LAB.' },
+    { q: 'What is THE CELLJET?', a: 'THE CELLJET is a professional cosmetic device (Cosmetic Delivery System) that delivers cosmetic ampoules onto the skin without needles, using an Electromagnetic Drive System. It is researched, developed and manufactured in Korea.' },
     { q: 'Is it a medical device?', a: 'No. THE CELLJET is a cosmetic device and is not intended to diagnose or treat any disease. It is KC registered (electrical safety, EMC) and meets CE (LVD, EMC) requirements.' },
     { q: 'Who uses it, and where?', a: 'Trained professionals use it in skin care salons, aesthetic centers and clinic care rooms. As it delivers ampoules with pressure, user training is essential to use it correctly and efficiently, and training is provided with every installation.' },
-    { q: 'Which areas can it be used on?', a: 'There are 4 modes — Face & Neck, Scalp, Body and Special (for high-performance ampoules) — each with 9 intensity levels. It is not used on the eyelids or close to the eyeball.' },
+    { q: 'Which areas can it be used on?', a: 'There are 4 modes — Face & Neck, Scalp, Body and Special (for high-performance ampoules) — each with 9 intensity levels. It is not used close to the eyeball.' },
     { q: 'Which ampoules does it use?', a: 'There are 6 dedicated ATON PLUS ampoules (RS, LS, CS, HS, MS, FS). It uses a 0.5 mL cylinder, adapter and cap, which are also compatible with standard products.' },
     { q: 'What about warranty and service?', a: 'Main parts such as electronics, the power unit and the drive unit are covered free of charge for 1 year from purchase. Consumables such as cylinders, ampoules and cables are excluded, and the warranty applies only to products from authorized channels. The handpiece lasts about 1,000,000 shots.' },
     { q: 'Can I see the device and get a consultation?', a: `Yes. Contact us by email (cuenter333@gmail.com), phone (${phone}), KakaoTalk channel "THE CELLJET", or the form below. We will arrange a demo and consultation.` },

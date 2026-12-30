@@ -22,7 +22,6 @@ export default {
     productAlt: ['THE CELLJET', '더셀젯', '니들프리 앰플 전달 기기'],
     productDesc: '바늘 없이 전자기 구동 방식으로 화장품 앰플을 피부에 전달하는 전문가용 미용기기',
     productCategory: '미용기기',
-    manufacturerName: 'I LASER LAB (아이레이저랩)',
   },
 
   nav: [
@@ -49,7 +48,7 @@ export default {
     desc: ['바늘 없이 앰플을 전달하는 전문가용 미용기기, 더셀젯.', '본 제품은 미용 목적의 기기이며, 질병의 진단이나 치료를 위한 의료기기가 아닙니다.'],
     company: '상호', ceo: '대표', biz: '사업자등록번호', tel: '전화', email: '이메일', kakao: '카카오톡 채널', mfr: '제조',
     privacy: '개인정보처리방침',
-    companyName: site.company, ceoName: site.ceo, address: site.address, manufacturer: site.manufacturer,
+    companyName: site.company, address: site.address,
   },
 
   hero: {
@@ -69,14 +68,14 @@ export default {
     cards: [
       ['바늘 없는 전달 방식', '전자기력으로 플런저를 구동해 약 20~25MPa의 순간 압력을 만듭니다. 이 압력으로 지름 약 130~150㎛ 노즐을 통해 앰플을 분사합니다.'],
       ['전문가용 설계', '부위별 모드, 9단계 강도, 설정 저장과 사용 기록을 갖췄습니다. 고객마다 같은 조건으로 관리할 수 있습니다.'],
-      ['한국 연구 · 개발 · 제조', '아이레이저랩(I LASER LAB)이 한국에서 연구 · 개발하고 직접 제조합니다. 구입일로부터 1년간 주요 부품을 무상 보증합니다.'],
+      ['한국 연구 · 개발 · 제조', '한국에서 연구 · 개발하고 직접 제조합니다. 구입일로부터 1년간 주요 부품을 무상 보증합니다.'],
     ],
   },
 
   korea: {
     eyebrow: 'Made in Korea',
     title: '한국에서 연구 · 개발하고, 한국에서 만들었습니다',
-    lead: '전자기력으로 플런저를 구동해 순간적으로 높은 압력을 만들고, 앰플을 분사하는 <strong>전자기 구동 방식</strong>입니다.<br class="pc" /> 특허 3건과 함께 아이레이저랩이 한국에서 직접 제조합니다.',
+    lead: '전자기력으로 플런저를 구동해 순간적으로 높은 압력을 만들고, 앰플을 분사하는 <strong>전자기 구동 방식</strong>입니다.<br class="pc" /> 특허 3건과 함께 한국에서 직접 제조합니다.',
     head: ['', '전자기 구동 방식 (Electromagnetic Drive System)'],
     rows: [
       ['원리', '전자기력으로 플런저를 구동해 순간적으로 높은 압력을 만들어 앰플을 분사'],
