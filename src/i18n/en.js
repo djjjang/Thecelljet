@@ -191,7 +191,7 @@ export default {
     ['Memory', '5 saved settings'],
     ['Control', '10.1-inch color LCD touchscreen'],
     ['Power input', 'AC 100–240 V, 50/60 Hz'],
-    ['Peak power consumption', '360 W'],
+    ['Max. power consumption', '99 W'],
     ['Weight', 'Approx. 4 kg'],
     ['Noise', 'Below 65 dB'],
     ['Operating environment', '10–30°C, humidity 80% or less'],
